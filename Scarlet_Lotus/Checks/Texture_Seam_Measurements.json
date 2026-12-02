@@ -1,0 +1,234 @@
+[
+  {
+    "material": "01_floor_IMG_5802",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.004194750816993464,
+        "vertical_seam_mean": 0.0013352736928104573,
+        "internal_x_gradient_mean": 0.0014976908060895745,
+        "internal_y_gradient_mean": 0.005950065714691674,
+        "seam_to_internal_x": 2.800812290452548,
+        "seam_to_internal_y": 0.22441326816163573
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.006368719362745098,
+        "vertical_seam_mean": 0.004296875,
+        "internal_x_gradient_mean": 0.0023470745238129446,
+        "internal_y_gradient_mean": 0.008840767544804926,
+        "seam_to_internal_x": 2.7134713014560705,
+        "seam_to_internal_y": 0.48602963240730834
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.0022014144199346396,
+        "vertical_seam_mean": 0.005400454452614376,
+        "internal_x_gradient_mean": 0.0013974596247776905,
+        "internal_y_gradient_mean": 0.0046750858875853705,
+        "seam_to_internal_x": 1.5752973330337492,
+        "seam_to_internal_y": 1.155156200863649
+      }
+    }
+  },
+  {
+    "material": "02_wood_IMG_5805",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.0005987030228758169,
+        "vertical_seam_mean": 0.0016269658905228759,
+        "internal_x_gradient_mean": 0.0023688133299647816,
+        "internal_y_gradient_mean": 0.0007152799355066077,
+        "seam_to_internal_x": 0.2527438592574613,
+        "seam_to_internal_y": 2.2745862280766382
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.0015318627450980381,
+        "vertical_seam_mean": 0.0024777879901960766,
+        "internal_x_gradient_mean": 0.0032097332628092745,
+        "internal_y_gradient_mean": 0.001131890912813586,
+        "seam_to_internal_x": 0.477255466317876,
+        "seam_to_internal_y": 2.1890696021553357
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.0009261386846405213,
+        "vertical_seam_mean": 0.0007652930964052278,
+        "internal_x_gradient_mean": 0.0013906727568999415,
+        "internal_y_gradient_mean": 0.0004348974173307972,
+        "seam_to_internal_x": 0.6659644981505571,
+        "seam_to_internal_y": 1.7597094530987312
+      }
+    }
+  },
+  {
+    "material": "03_plaster_IMG_5806",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.005965328839869281,
+        "vertical_seam_mean": 0.00547704758986928,
+        "internal_x_gradient_mean": 0.0076138823084395775,
+        "internal_y_gradient_mean": 0.0082388407129156,
+        "seam_to_internal_x": 0.7834805685474066,
+        "seam_to_internal_y": 0.6647837700373547
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.009897748161764707,
+        "vertical_seam_mean": 0.008394607843137256,
+        "internal_x_gradient_mean": 0.01074395265937958,
+        "internal_y_gradient_mean": 0.012375439802508692,
+        "seam_to_internal_x": 0.921238996071327,
+        "seam_to_internal_y": 0.6783280414353873
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.007402088439542483,
+        "vertical_seam_mean": 0.008198018790849674,
+        "internal_x_gradient_mean": 0.009380577978473999,
+        "internal_y_gradient_mean": 0.009298006498031553,
+        "seam_to_internal_x": 0.7890866060202647,
+        "seam_to_internal_y": 0.8816963929402767
+      }
+    }
+  },
+  {
+    "material": "04_dark_marble_IMG_5804",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.0005859375,
+        "vertical_seam_mean": 0.00038743361928104573,
+        "internal_x_gradient_mean": 0.000773143549982279,
+        "internal_y_gradient_mean": 0.0007813949918939241,
+        "seam_to_internal_x": 0.7578637887018912,
+        "seam_to_internal_y": 0.49582301307306126
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.0008195465686274503,
+        "vertical_seam_mean": 0.00043466605392156866,
+        "internal_x_gradient_mean": 0.0011068886977116197,
+        "internal_y_gradient_mean": 0.001110767932447771,
+        "seam_to_internal_x": 0.7404055803639336,
+        "seam_to_internal_y": 0.39132031203287093
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.0,
+        "vertical_seam_mean": 0.0,
+        "internal_x_gradient_mean": 3.367553665335199e-08,
+        "internal_y_gradient_mean": 4.864244183261954e-08,
+        "seam_to_internal_x": 0.0,
+        "seam_to_internal_y": 0.0
+      }
+    }
+  },
+  {
+    "material": "05_gold_metal_IMG_5816",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.0014986723856209151,
+        "vertical_seam_mean": 0.003008833741830065,
+        "internal_x_gradient_mean": 0.001162715254030288,
+        "internal_y_gradient_mean": 0.0031565970076965814,
+        "seam_to_internal_x": 1.2889418801603472,
+        "seam_to_internal_y": 0.9531890623015127
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.0023782169117647052,
+        "vertical_seam_mean": 0.0035654105392156884,
+        "internal_x_gradient_mean": 0.0018326881848855809,
+        "internal_y_gradient_mean": 0.003552089993606138,
+        "seam_to_internal_x": 1.2976658721206211,
+        "seam_to_internal_y": 1.0037500585946662
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.000196589052287581,
+        "vertical_seam_mean": 0.00023105596405228676,
+        "internal_x_gradient_mean": 0.00017703229618667142,
+        "internal_y_gradient_mean": 0.0002961570126137075,
+        "seam_to_internal_x": 1.1104699906297775,
+        "seam_to_internal_y": 0.7801806278808757
+      }
+    }
+  },
+  {
+    "material": "06_relief_fabric_IMG_5822",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.0013754850898692814,
+        "vertical_seam_mean": 0.0012037888071895425,
+        "internal_x_gradient_mean": 0.0017080328851842804,
+        "internal_y_gradient_mean": 0.0018476775404226175,
+        "seam_to_internal_x": 0.805303634256948,
+        "seam_to_internal_y": 0.6515145531910298
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.0022307751225490195,
+        "vertical_seam_mean": 0.0019512101715686264,
+        "internal_x_gradient_mean": 0.0023150649907923595,
+        "internal_y_gradient_mean": 0.0025915710805267385,
+        "seam_to_internal_x": 0.9635907118899107,
+        "seam_to_internal_y": 0.7529062915658257
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.002348217933006535,
+        "vertical_seam_mean": 0.002738204656862744,
+        "internal_x_gradient_mean": 0.0028890900815117604,
+        "internal_y_gradient_mean": 0.003073064839027941,
+        "seam_to_internal_x": 0.8127880636306758,
+        "seam_to_internal_y": 0.8910338051080242
+      }
+    }
+  },
+  {
+    "material": "07_ribbed_surface_IMG_5832",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.0012925091911764705,
+        "vertical_seam_mean": 0.0009523080065359475,
+        "internal_x_gradient_mean": 0.0014746533091029117,
+        "internal_y_gradient_mean": 0.0015943763899265943,
+        "seam_to_internal_x": 0.8764834305106965,
+        "seam_to_internal_y": 0.5972918393377564
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.0021350337009803906,
+        "vertical_seam_mean": 0.001043581495098038,
+        "internal_x_gradient_mean": 0.0015747925063100464,
+        "internal_y_gradient_mean": 0.0021235073131292076,
+        "seam_to_internal_x": 1.3557555629871936,
+        "seam_to_internal_y": 0.49144238338421947
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.0020992902369281028,
+        "vertical_seam_mean": 0.0011750663807189533,
+        "internal_x_gradient_mean": 0.001681882583730854,
+        "internal_y_gradient_mean": 0.0020967365087318913,
+        "seam_to_internal_x": 1.248178830814295,
+        "seam_to_internal_y": 0.5604263462888023
+      }
+    }
+  },
+  {
+    "material": "08_red_fabric_IMG_5760",
+    "maps": {
+      "BaseColor": {
+        "horizontal_seam_mean": 0.008116319444444443,
+        "vertical_seam_mean": 0.004871961805555555,
+        "internal_x_gradient_mean": 0.010400868474628901,
+        "internal_y_gradient_mean": 0.012540765796171504,
+        "seam_to_internal_x": 0.7803501663580099,
+        "seam_to_internal_y": 0.38848997618972253
+      },
+      "Roughness": {
+        "horizontal_seam_mean": 0.011774280024509805,
+        "vertical_seam_mean": 0.007509957107843136,
+        "internal_x_gradient_mean": 0.012708370189337338,
+        "internal_y_gradient_mean": 0.015256374479750376,
+        "seam_to_internal_x": 0.92649803626186,
+        "seam_to_internal_y": 0.49225044376113225
+      },
+      "Normal": {
+        "horizontal_seam_mean": 0.00384625204248366,
+        "vertical_seam_mean": 0.003100745506535947,
+        "internal_x_gradient_mean": 0.0056646755194913,
+        "internal_y_gradient_mean": 0.006498682613006121,
+        "seam_to_internal_x": 0.6789889428351691,
+        "seam_to_internal_y": 0.4771344734285497
+      }
+    }
+  }
+]

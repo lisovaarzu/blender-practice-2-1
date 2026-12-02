@@ -1,0 +1,1595 @@
+АЛЫЙ ЛОТОС — ПРИМЕНЕНИЕ ВОСЬМИ СОБСТВЕННЫХ МАТЕРИАЛОВ
+Утверждённая пользователем версия; подробное текстовое описание вместо DOCX.
+
+ФАКТИЧЕСКИЙ ПРОЦЕСС
+Обработка выполнена Python/Pillow/NumPy/SciPy и ImageMagick; Photoshop не запускался. PSD содержат настоящие слои сохранённых стадий, но не фиктивную историю Photoshop. Substance Painter не установлен и не запускался. Финиш выполнен в Blender 4.3.2, запечён в PBR-карты; дополнительные Painter-файлы нужны только для подтверждения именно этой программы при необходимости.
+Все восемь исходных JPEG сохранены без изменения байтов. В первичной обработке фотографии обрезаны по указанным ниже координатам, приведены к 2048×2048, неравномерное освещение оценено Gaussian-фильтром sigma=90 px. Яркостная детализация нормализована отношением к освещению и окрашена под палитру сцены. Перспективная коррекция отдельно не выполнялась. Обработка не является фотометрическим сканированием.
+После смещения (1024,1024) сохранён кадр видимого шва. Для семи материалов применена FFT-декомпозиция periodic-plus-smooth; для металла выполнена дополнительная обработка, описанная ниже. Сохранены финал и реальная сетка 3×3. Источники не заменены сгенерированными изображениями.
+Normal OpenGL вычислена по специально ограниченному частотному рельефу, а не напрямую из всей цветовой карты: Gaussian sigma 1.2 минус sigma 18; для камня/металла отдельное ослабление высоких частот. Карты Height являются оценкой микрорельефа из фотографии, а не измеренной геометрией.
+BaseColor — sRGB; Roughness/Normal/Height/Metallic и маски — Non-Color. Восемь базовых комплектов тайловые; финальные атласы объектов используют уникальные UV и не обязаны быть тайловыми.
+В итоговом BLEND материалы комнаты объединены по 16 атласам коллекций: <имя коллекции>_PBR_Atlas. Названия исходных шейдеров ниже — этап до запекания. Точное соответствие сохранено также в Source_Material_Assignments.json. Имена объектов при запекании сохранены.
+Геометрический финиш: знаковая кривизна вычисленной сетки, раздельные Convexity/Concavity, AO лучами на расстоянии 30 мм. Noise только разбивает маски. Edge Wear на выпуклостях, Dirt в углублениях, редкие направленные Scratches, локальное повреждение покрытия и вариация Roughness. AO закэширован и включён в соответствующие маски/финиш. Отдельная AO-карта сохранена; повторное сильное умножение на BaseColor не требуется.
+Ткани и обои не подвергались искусственному металлическому износу. Их рельеф/шероховатость и AO запечены, но маски не означают, что на каждом материале применены все виды повреждений.
+
+==============================================================================
+1. Ламинат — деревянный пол
+Исходная фотография: IMG_5802.jpeg; сохранённое имя: 01_floor_IMG_5802.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [80, 100, 1070, 1410].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Волокна сохранены в яркостном рисунке; микрорельеф ограничен полосой частот, средняя Roughness 0.42 до финиша.
+Базовые файлы: Textures/01_floor_IMG_5802/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/01_floor_IMG_5802/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/01_floor_IMG_5802_Stages.psd.
+Исходные шейдеры Blender: 01 • floor • IMG_5802.
+Итоговые шейдеры Blender: 01_Architecture_PBR_Atlas.
+Конкретное применение: 50 отдельных досок пола Photographic timber floor plank и их числовые варианты; финиш включён в архитектурный атлас.
+Финиш материала «01 • floor • IMG_5802»: Edge Wear/Curvature/Dirt/Scratches/Roughness Variation/Material Damage/AO, тип wood; параметр глубины микроповреждений 100 мкм. Повреждения редкие, ограничены масками конкретной геометрии, а не глобальным шумом.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: 01 • floor • IMG_5802
+    Photographic timber floor plank → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.001 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.002 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.003 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.004 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.005 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.006 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.007 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.008 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.009 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.010 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.011 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.012 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.013 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.014 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.015 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.016 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.017 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.018 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.019 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.020 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.021 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.022 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.023 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.024 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.025 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.026 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.027 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.028 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.029 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.030 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.031 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.032 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.033 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.034 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.035 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.036 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.037 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.038 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.039 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.040 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.041 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.042 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.043 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.044 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.045 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.046 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.047 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.048 → 01_Architecture; полигонов исходного материала: 98
+    Photographic timber floor plank.049 → 01_Architecture; полигонов исходного материала: 98
+
+==============================================================================
+2. Мебельная поверхность — красное дерево
+Исходная фотография: IMG_5805.jpeg; сохранённое имя: 02_wood_IMG_5805.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [70, 90, 1080, 1430].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Направление древесного рисунка задано фотографическими UV; средняя Roughness 0.30 до финиша; волокна и поры не заменены случайным шумом.
+Базовые файлы: Textures/02_wood_IMG_5805/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/02_wood_IMG_5805/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/02_wood_IMG_5805_Stages.psd.
+Исходные шейдеры Blender: Mahogany • IMG_5805.
+Итоговые шейдеры Blender: 01_Architecture_PBR_Atlas; 02_Carved_Cabinet_PBR_Atlas; 03_Three_Fold_Screen_PBR_Atlas; 05_Dragon_Pedestal_PBR_Atlas; 06_Vanity_Cosmetics_PBR_Atlas; 07_Porcelain_And_Blossoms_PBR_Atlas; 08_Jewellery_Casket_And_Fan_PBR_Atlas; 10_Lotus_Wall_Scroll_PBR_Atlas; 11_Chinese_Lanterns_PBR_Atlas; A_Vanity_Rebuilt_PBR_Atlas; C_Curtains_Rebuilt_PBR_Atlas; D_Gown_Rebuilt_PBR_Atlas.
+Конкретное применение: Фигурные ножки Sculpted cabriole leg, резные лапки Carved lion foot toe, корпус и ящики туалетного столика; деревянные части стойки платья, шкафа, рам ширмы, столика дракона, шкатулок и китайской архитектурной решётки. Полный фактический список ниже.
+Финиш материала «Mahogany • IMG_5805»: Edge Wear/Curvature/Dirt/Scratches/Roughness Variation/Material Damage/AO, тип wood; параметр глубины микроповреждений 100 мкм. Повреждения редкие, ограничены масками конкретной геометрии, а не глобальным шумом.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: Mahogany • IMG_5805
+    Sculpted cabriole leg → A_Vanity_Rebuilt; полигонов исходного материала: 840
+    Carved lion foot toe → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.001 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.002 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Sculpted cabriole leg.001 → A_Vanity_Rebuilt; полигонов исходного материала: 840
+    Carved lion foot toe.003 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.004 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.005 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Sculpted cabriole leg.002 → A_Vanity_Rebuilt; полигонов исходного материала: 840
+    Carved lion foot toe.006 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.007 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.008 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Sculpted cabriole leg.003 → A_Vanity_Rebuilt; полигонов исходного материала: 840
+    Carved lion foot toe.009 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.010 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Carved lion foot toe.011 → A_Vanity_Rebuilt; полигонов исходного материала: 200
+    Vanity drawer carcass → A_Vanity_Rebuilt; полигонов исходного материала: 98
+    Convex drawer front → A_Vanity_Rebuilt; полигонов исходного материала: 192
+    Convex drawer front.001 → A_Vanity_Rebuilt; полигонов исходного материала: 192
+    Convex drawer front.002 → A_Vanity_Rebuilt; полигонов исходного материала: 192
+    Curved pierced apron edge → A_Vanity_Rebuilt; полигонов исходного материала: 256
+    Curved pierced apron edge.001 → A_Vanity_Rebuilt; полигонов исходного материала: 256
+    Window carved jamb → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window carved jamb.001 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window frame → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window frame.001 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lattice muntin → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lattice muntin.001 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lattice muntin.002 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lattice horizontal → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lattice horizontal.001 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lattice horizontal.002 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Rack carved plinth → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Rack carved plinth.001 → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Rack ogee upright → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Rack geometric fret bracket → D_Gown_Rebuilt; полигонов исходного материала: 18
+    Rack geometric fret bracket.001 → D_Gown_Rebuilt; полигонов исходного материала: 18
+    Rack geometric fret bracket.002 → D_Gown_Rebuilt; полигонов исходного материала: 18
+    Rack ogee upright.001 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Rack geometric fret bracket.003 → D_Gown_Rebuilt; полигонов исходного материала: 18
+    Rack geometric fret bracket.004 → D_Gown_Rebuilt; полигонов исходного материала: 18
+    Rack geometric fret bracket.005 → D_Gown_Rebuilt; полигонов исходного материала: 18
+    Rack horizontal polished crossbar → D_Gown_Rebuilt; полигонов исходного материала: 96
+    Arched rack carved crest → D_Gown_Rebuilt; полигонов исходного материала: 256
+    Shaped wooden hanger → D_Gown_Rebuilt; полигонов исходного материала: 144
+    Raised mahogany base → 01_Architecture; полигонов исходного материала: 98
+    Back architectural upright → 01_Architecture; полигонов исходного материала: 98
+    Back architectural upright.001 → 01_Architecture; полигонов исходного материала: 98
+    Left front upright → 01_Architecture; полигонов исходного материала: 98
+    Left lattice carved jamb → 01_Architecture; полигонов исходного материала: 98
+    Left lattice carved jamb.001 → 01_Architecture; полигонов исходного материала: 98
+    Left lattice carved horizontal rail → 01_Architecture; полигонов исходного материала: 98
+    Left lattice carved horizontal rail.001 → 01_Architecture; полигонов исходного материала: 98
+    Chinese architectural fret → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.001 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.002 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.003 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.004 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.005 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.006 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.007 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.008 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.009 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.010 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.011 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.012 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.013 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.014 → 01_Architecture; полигонов исходного материала: 12
+    Chinese architectural fret.015 → 01_Architecture; полигонов исходного материала: 12
+    Carved Chinese geometric lattice → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.001 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.002 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.003 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.004 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.005 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.006 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.007 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.008 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.009 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.010 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.011 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.012 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.013 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.014 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.015 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.016 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.017 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.018 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.019 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.020 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.021 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.022 → 01_Architecture; полигонов исходного материала: 30
+    Carved Chinese geometric lattice.023 → 01_Architecture; полигонов исходного материала: 30
+    Cabinet back panel → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet solid carved stiles → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet solid carved stiles.001 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet shelf with profiled edge → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet shelf with profiled edge.001 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet shelf with profiled edge.002 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet shelf with profiled edge.003 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet shelf with profiled edge.004 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet shelf with profiled edge.005 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet individual drawer → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet individual drawer.001 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet individual drawer.002 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet individual drawer.003 → 02_Carved_Cabinet; полигонов исходного материала: 98
+    Cabinet scalloped crown → 02_Carved_Cabinet; полигонов исходного материала: 192
+    Screen carved vertical stile → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen carved vertical stile.001 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.001 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.002 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen scalloped upper profile → 03_Three_Fold_Screen; полигонов исходного материала: 192
+    Screen openwork crest curl → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.001 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.002 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.003 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.004 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.005 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen carved vertical stile.002 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen carved vertical stile.003 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.003 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.004 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.005 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen scalloped upper profile.001 → 03_Three_Fold_Screen; полигонов исходного материала: 192
+    Screen openwork crest curl.006 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.007 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.008 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.009 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.010 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.011 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen carved vertical stile.004 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen carved vertical stile.005 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.006 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.007 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen horizontal rail.008 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+    Screen scalloped upper profile.002 → 03_Three_Fold_Screen; полигонов исходного материала: 192
+    Screen openwork crest curl.012 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.013 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.014 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.015 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.016 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Screen openwork crest curl.017 → 03_Three_Fold_Screen; полигонов исходного материала: 48
+    Pedestal curved carved leg → 05_Dragon_Pedestal; полигонов исходного материала: 144
+    Pedestal curved carved leg.001 → 05_Dragon_Pedestal; полигонов исходного материала: 144
+    Pedestal curved carved leg.002 → 05_Dragon_Pedestal; полигонов исходного материала: 144
+    Pedestal curved carved leg.003 → 05_Dragon_Pedestal; полигонов исходного материала: 144
+    Palette solid lacquer base → 06_Vanity_Cosmetics; полигонов исходного материала: 98
+    Palette open curved rim → 06_Vanity_Cosmetics; полигонов исходного материала: 98
+    Fine plum flowering twig → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.001 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.002 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.003 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.004 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.005 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.006 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.007 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.008 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.009 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.010 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.011 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.012 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.013 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.014 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.015 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.016 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.017 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.018 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.019 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.020 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.021 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.022 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Fine plum flowering twig.023 → 07_Porcelain_And_Blossoms; полигонов исходного материала: 48
+    Casket sculpted bottom → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Casket curved side → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Casket curved side.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Carved bamboo fan rib → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.004 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.005 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.006 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.007 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.008 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.009 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.010 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.011 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.012 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.013 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.014 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.015 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.016 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.017 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.018 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.019 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.020 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Carved bamboo fan rib.021 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 12
+    Casket carved lid outer panel → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Scroll carved wooden roller → 10_Lotus_Wall_Scroll; полигонов исходного материала: 24
+    Scroll carved wooden roller.001 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 24
+    Lantern carved cornice → 11_Chinese_Lanterns; полигонов исходного материала: 30
+    Lantern carved cornice.001 → 11_Chinese_Lanterns; полигонов исходного материала: 30
+    Lantern pagoda-shaped cap → 11_Chinese_Lanterns; полигонов исходного материала: 18
+    Lantern carved cornice.002 → 11_Chinese_Lanterns; полигонов исходного материала: 30
+    Lantern carved cornice.003 → 11_Chinese_Lanterns; полигонов исходного материала: 30
+    Lantern pagoda-shaped cap.001 → 11_Chinese_Lanterns; полигонов исходного материала: 18
+    Lantern upright carved frame → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.001 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.002 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.003 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.004 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.005 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Floor lantern ogee foot → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Floor lantern ogee foot.001 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Floor lantern ogee foot.002 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Floor lantern ogee foot.003 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.006 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.007 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.008 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.009 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.010 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Lantern upright carved frame.011 → 11_Chinese_Lanterns; полигонов исходного материала: 60
+    Wall lantern carved bracket → 11_Chinese_Lanterns; полигонов исходного материала: 96
+
+==============================================================================
+3. Обои — фактурная штукатурная стена
+Исходная фотография: IMG_5806.jpeg; сохранённое имя: 03_plaster_IMG_5806.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [60, 70, 1090, 1450].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Полосовой рельеф обоев; Roughness около 0.76. Крупные пятна цвета не объявляются геометрическими измерениями рельефа.
+Базовые файлы: Textures/03_plaster_IMG_5806/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/03_plaster_IMG_5806/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/03_plaster_IMG_5806_Stages.psd.
+Исходные шейдеры Blender: 03 • textured wallpaper • IMG_5806.
+Итоговые шейдеры Blender: 01_Architecture_PBR_Atlas; C_Curtains_Rebuilt_PBR_Atlas.
+Конкретное применение: Обе стены угловой комнаты и части оконного проёма: Full left return wall, Back wall left of window, Back wall right window jamb, Window spandrel lower/upper, Window plaster pier и Window lintel.
+Финиш: собственные цвет/шероховатость/Normal и запечённый AO; отдельный агрессивный Edge Wear/сколы не добавлялись этому типу поверхности. Геометрические золотые/деревянные детали рядом обрабатывались своими материалами.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: 03 • textured wallpaper • IMG_5806
+    Window plaster pier → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window plaster pier.001 → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Window lintel → C_Curtains_Rebuilt; полигонов исходного материала: 98
+    Back wall left of window → 01_Architecture; полигонов исходного материала: 98
+    Back wall right window jamb → 01_Architecture; полигонов исходного материала: 98
+    Window spandrel lower → 01_Architecture; полигонов исходного материала: 98
+    Window spandrel upper → 01_Architecture; полигонов исходного материала: 98
+    Full left return wall → 01_Architecture; полигонов исходного материала: 98
+
+==============================================================================
+4. Кухонная столешница — тёмный декоративный камень
+Исходная фотография: IMG_5804.jpeg; сохранённое имя: 04_dark_marble_IMG_5804.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [100, 220, 1040, 1370].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Полированная поверхность, Roughness около 0.19. Для Height/Normal использована только сильно ослабленная высокочастотная компонента: прожилки остаются цветом, не глубокими трещинами.
+Базовые файлы: Textures/04_dark_marble_IMG_5804/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/04_dark_marble_IMG_5804/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/04_dark_marble_IMG_5804_Stages.psd.
+Исходные шейдеры Blender: Polished dark stone • IMG_5804.
+Итоговые шейдеры Blender: 05_Dragon_Pedestal_PBR_Atlas; A_Vanity_Rebuilt_PBR_Atlas.
+Конкретное применение: Profiled dark stone top — профилированная столешница туалетного столика; Carved pedestal turned top — верхняя каменная часть подставки дракона.
+Финиш материала «Polished dark stone • IMG_5804»: Edge Wear/Curvature/Dirt/Scratches/Roughness Variation/Material Damage/AO, тип stone; параметр глубины микроповреждений 8 мкм. Повреждения редкие, ограничены масками конкретной геометрии, а не глобальным шумом.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: Polished dark stone • IMG_5804
+    Profiled dark stone top → A_Vanity_Rebuilt; полигонов исходного материала: 98
+    Carved pedestal turned top → 05_Dragon_Pedestal; полигонов исходного материала: 256
+
+==============================================================================
+5. Мебельная ручка — шлифованный золотистый металл
+Исходная фотография: IMG_5816.jpeg; сохранённое имя: 05_gold_metal_IMG_5816.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [310, 100, 610, 870].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Сохранены локальные риски исходного металла; базовая Roughness около 0.28. Рельеф ослаблен относительно обоев/дерева; Metallic=1.
+Базовые файлы: Textures/05_gold_metal_IMG_5816/BaseColor.png, Height.png, Metallic.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/05_gold_metal_IMG_5816/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/05_gold_metal_IMG_5816_Stages.psd.
+Исходные шейдеры Blender: Antique gold • IMG_5816.
+Итоговые шейдеры Blender: 02_Carved_Cabinet_PBR_Atlas; 03_Three_Fold_Screen_PBR_Atlas; 04_Rug_And_Pouf_PBR_Atlas; 05_Dragon_Pedestal_PBR_Atlas; 06_Vanity_Cosmetics_PBR_Atlas; 07_Porcelain_And_Blossoms_PBR_Atlas; 08_Jewellery_Casket_And_Fan_PBR_Atlas; 09_Personal_Boxes_And_Jade_PBR_Atlas; 10_Lotus_Wall_Scroll_PBR_Atlas; 11_Chinese_Lanterns_PBR_Atlas; A_Vanity_Rebuilt_PBR_Atlas; B_Mirror_Rebuilt_PBR_Atlas; C_Curtains_Rebuilt_PBR_Atlas; D_Gown_Rebuilt_PBR_Atlas; E_Dragon_Replacement_PBR_Atlas.
+Конкретное применение: Золотые накладки и листья ножек, рама и цветы зеркала, завитки, канты, ручки, стойка платья, фурнитура шкатулок и украшения. Точный список 713 объектов материала приведён ниже; вспомогательное золото отдельных вышивок может использовать отдельный материал, это не ещё одна собственная фотография.
+Дополнительно убрана постоянная цилиндрическая световая полоса ручки: медианная оценка логарифмического освещения по столбцам (sigma=4), строкам (sigma=120), локальный фон sigma=90. Четыре полупериодически сдвинутых фрагмента самой фотографии смешаны весами sin², без генеративной замены. Финальные стадии 03–06 содержат этот вариант; ранний FFT-проход сохранён в Earlier_Periodic_Pass/.
+Финиш материала «Antique gold • IMG_5816»: Edge Wear/Curvature/Dirt/Scratches/Roughness Variation/Material Damage/AO, тип metal; параметр глубины микроповреждений 40 мкм. Повреждения редкие, ограничены масками конкретной геометрии, а не глобальным шумом.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: Antique gold • IMG_5816
+    Acanthus knee leaf → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.001 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.002 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.003 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.004 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.005 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.006 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.007 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.008 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.009 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.010 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.011 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.012 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.013 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.014 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Acanthus knee leaf.015 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Drawer rocaille handle backplate → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Drawer rocaille handle backplate.001 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Drawer rocaille handle backplate.002 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Drawer rocaille handle backplate.003 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Drawer rocaille handle backplate.004 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Drawer rocaille handle backplate.005 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.001 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.002 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.003 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.004 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.005 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.006 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Carved apron acanthus.007 → A_Vanity_Rebuilt; полигонов исходного материала: 232
+    Cabriole gilded flute → A_Vanity_Rebuilt; полигонов исходного материала: 432
+    Cabriole gilded flute.001 → A_Vanity_Rebuilt; полигонов исходного материала: 432
+    Cabriole gilded flute.002 → A_Vanity_Rebuilt; полигонов исходного материала: 432
+    Cabriole gilded flute.003 → A_Vanity_Rebuilt; полигонов исходного материала: 432
+    Drawer inlaid gold string → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Drawer inlaid gold string.001 → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Drawer articulated swan neck pull → A_Vanity_Rebuilt; полигонов исходного материала: 192
+    Drawer inlaid gold string.002 → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Drawer inlaid gold string.003 → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Drawer articulated swan neck pull.001 → A_Vanity_Rebuilt; полигонов исходного материала: 192
+    Drawer inlaid gold string.004 → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Drawer inlaid gold string.005 → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Drawer articulated swan neck pull.002 → A_Vanity_Rebuilt; полигонов исходного материала: 192
+    Acanthus apron volute → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.001 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.002 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.003 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.004 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.005 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.006 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Acanthus apron volute.007 → A_Vanity_Rebuilt; полигонов исходного материала: 324
+    Fine metal top edge → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Fine metal top edge.001 → A_Vanity_Rebuilt; полигонов исходного материала: 48
+    Lotus pointed petal → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.001 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.002 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.003 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.004 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.005 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.006 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.007 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.008 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.009 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.010 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.011 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.012 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.013 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.014 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.015 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pollen → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.001 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.002 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.003 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.004 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.005 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.006 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.007 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.001 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.002 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.003 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.001 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.002 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.003 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.004 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.005 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.006 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.007 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.008 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.009 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.010 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.011 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.012 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.013 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.014 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.015 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pollen → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.001 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.002 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.003 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.004 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.005 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.006 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.007 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.004 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.005 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.021 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.022 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.023 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.024 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.025 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.026 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.027 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.028 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.029 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.030 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.031 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.032 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.033 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.034 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.035 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.036 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pollen.008 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.009 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.010 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.011 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.012 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.013 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.014 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.015 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.006 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.007 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.021 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.022 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.023 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.024 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.025 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.026 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.027 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.028 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.029 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.030 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.031 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.032 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.033 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.034 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.035 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.036 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pollen.008 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.009 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.010 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.011 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.012 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.013 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.014 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.015 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.008 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.009 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.010 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.011 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.042 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.043 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.044 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.045 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.046 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.047 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.048 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.049 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.050 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.051 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.052 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.053 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.054 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.055 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.056 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.057 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pollen.016 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.017 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.018 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.019 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.020 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.021 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.022 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.023 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.012 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.013 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.014 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.015 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.042 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.043 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.044 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.045 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.046 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.047 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.048 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.049 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.050 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.051 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.052 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.053 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.054 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.055 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.056 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.057 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pollen.016 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.017 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.018 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.019 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.020 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.021 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.022 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.023 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.016 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.017 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.018 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.019 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.063 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.064 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.065 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.066 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.067 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.068 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.069 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.070 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.071 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.072 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.073 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.074 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.075 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.076 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.077 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.078 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pollen.024 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.025 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.026 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.027 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.028 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.029 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.030 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.031 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.020 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.021 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.084 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.085 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.086 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.087 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.088 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.089 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.090 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.091 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.092 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.093 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.094 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.095 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.096 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.097 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.098 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.099 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pollen.032 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.033 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.034 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.035 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.036 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.037 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.038 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.039 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.022 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.023 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.063 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.064 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.065 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.066 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.067 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.068 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.069 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.070 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.071 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.072 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.073 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.074 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.075 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.076 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.077 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pointed petal.078 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Lotus pollen.024 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.025 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.026 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.027 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.028 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.029 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.030 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Lotus pollen.031 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.024 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.025 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.026 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.027 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.105 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.106 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.107 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.108 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.109 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.110 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.111 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.112 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.113 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.114 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.115 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.116 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.117 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.118 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.119 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pointed petal.120 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Peony pollen.040 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.041 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.042 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.043 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.044 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.045 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.046 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Peony pollen.047 → B_Mirror_Rebuilt; полигонов исходного материала: 120
+    Gilded botanical leaf.028 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.029 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.030 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Gilded botanical leaf.031 → B_Mirror_Rebuilt; полигонов исходного материала: 232
+    Moulded gold frame → B_Mirror_Rebuilt; полигонов исходного материала: 1024
+    Moulded gold frame.001 → B_Mirror_Rebuilt; полигонов исходного материала: 1024
+    Moulded gold frame.002 → B_Mirror_Rebuilt; полигонов исходного материала: 1024
+    Fine curling floral branch → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.001 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.002 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.003 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.004 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.005 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.006 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.007 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.008 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.009 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.010 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.011 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.012 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.013 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.014 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Fine curling floral branch.015 → B_Mirror_Rebuilt; полигонов исходного материала: 324
+    Turned gold tassel crown → C_Curtains_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.001 → C_Curtains_Rebuilt; полигонов исходного материала: 200
+    Braided gold tieback → C_Curtains_Rebuilt; полигонов исходного материала: 640
+    Tassel collar → C_Curtains_Rebuilt; полигонов исходного материала: 192
+    Braided gold tieback.001 → C_Curtains_Rebuilt; полигонов исходного материала: 640
+    Tassel collar.001 → C_Curtains_Rebuilt; полигонов исходного материала: 192
+    Upright gilt collar → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Upright gilt collar.001 → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Upright gilt collar.002 → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Rack foot acanthus → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Rack foot acanthus.001 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Rack foot acanthus.002 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Upright gilt collar.003 → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Upright gilt collar.004 → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Upright gilt collar.005 → D_Gown_Rebuilt; полигонов исходного материала: 98
+    Rack foot acanthus.003 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Rack foot acanthus.004 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Rack foot acanthus.005 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.001 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.002 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.003 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.004 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.005 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.006 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.007 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.008 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Carved crest foliage.009 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.001 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.002 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.003 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.004 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.005 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.006 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.007 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.008 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.009 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.010 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.011 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.012 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.013 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.014 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pointed petal.015 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Crest lotus pollen → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.001 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.002 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.003 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.004 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.005 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.006 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Crest lotus pollen.007 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pointed petal → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.001 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.002 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.003 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.004 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.005 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.006 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.007 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.008 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.009 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.010 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.011 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.012 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.013 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.014 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.015 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pollen → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.001 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.002 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.003 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.004 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.005 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.006 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.007 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pointed petal.021 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.022 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.023 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.024 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.025 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.026 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.027 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.028 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.029 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.030 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.031 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.032 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.033 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.034 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.035 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pointed petal.036 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Shoulder layered lotus pollen.008 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.009 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.010 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.011 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.012 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.013 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.014 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Shoulder layered lotus pollen.015 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pointed petal → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.001 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.002 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.003 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.004 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.005 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.006 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.007 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.008 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.009 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.010 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.011 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.012 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.013 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.014 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pointed petal.015 → D_Gown_Rebuilt; полигонов исходного материала: 232
+    Belt filigree medallion pollen → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.001 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.002 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.003 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.004 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.005 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.006 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Belt filigree medallion pollen.007 → D_Gown_Rebuilt; полигонов исходного материала: 120
+    Turned gold tassel crown.002 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.003 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.004 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.005 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.006 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.007 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Turned gold tassel crown.008 → D_Gown_Rebuilt; полигонов исходного материала: 200
+    Carved rising crossbar end → D_Gown_Rebuilt; полигонов исходного материала: 144
+    Carved rising crossbar end.001 → D_Gown_Rebuilt; полигонов исходного материала: 144
+    Hanger hook → D_Gown_Rebuilt; полигонов исходного материала: 108
+    Shoulder linked gold chain → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.001 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.001 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.002 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.002 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.003 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.003 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.004 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.004 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.005 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.005 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.006 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.006 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Shoulder linked gold chain.007 → D_Gown_Rebuilt; полигонов исходного материала: 48
+    Shoulder drop ring.007 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Articulated belt pendant chain → D_Gown_Rebuilt; полигонов исходного материала: 60
+    Pendant oval chain link → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.001 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.002 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.003 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Tassel collar.002 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Articulated belt pendant chain.001 → D_Gown_Rebuilt; полигонов исходного материала: 60
+    Pendant oval chain link.004 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.005 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.006 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.007 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Tassel collar.003 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Articulated belt pendant chain.002 → D_Gown_Rebuilt; полигонов исходного материала: 60
+    Pendant oval chain link.008 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.009 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.010 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.011 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Tassel collar.004 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Articulated belt pendant chain.003 → D_Gown_Rebuilt; полигонов исходного материала: 60
+    Pendant oval chain link.012 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.013 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.014 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.015 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Tassel collar.005 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Articulated belt pendant chain.004 → D_Gown_Rebuilt; полигонов исходного материала: 60
+    Pendant oval chain link.016 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.017 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.018 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Pendant oval chain link.019 → D_Gown_Rebuilt; полигонов исходного материала: 128
+    Tassel collar.006 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Tassel collar.007 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Tassel collar.008 → D_Gown_Rebuilt; полигонов исходного материала: 192
+    Plinth fine gold inlay → E_Dragon_Replacement; полигонов исходного материала: 24
+    Plinth fine gold inlay.001 → E_Dragon_Replacement; полигонов исходного материала: 24
+    Small drawer bronze mount → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.001 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.002 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.003 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.004 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.005 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.006 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Small drawer bronze mount.007 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.001 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.002 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.003 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.004 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.005 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.006 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Cabinet carved crown foliage.007 → 02_Carved_Cabinet; полигонов исходного материала: 232
+    Shallow gold dragon crest • derivative of CC0 asset → 02_Carved_Cabinet; полигонов исходного материала: 64000
+    Flask turned metal neck → 02_Carved_Cabinet; полигонов исходного материала: 160
+    Perfume faceted stopper → 02_Carved_Cabinet; полигонов исходного материала: 50
+    Cabinet gold shelf string → 02_Carved_Cabinet; полигонов исходного материала: 36
+    Cabinet gold shelf string.001 → 02_Carved_Cabinet; полигонов исходного материала: 36
+    Cabinet gold shelf string.002 → 02_Carved_Cabinet; полигонов исходного материала: 36
+    Cabinet gold shelf string.003 → 02_Carved_Cabinet; полигонов исходного материала: 36
+    Cabinet gold shelf string.004 → 02_Carved_Cabinet; полигонов исходного материала: 36
+    Cabinet gold shelf string.005 → 02_Carved_Cabinet; полигонов исходного материала: 36
+    Cabinet drawer drop pull → 02_Carved_Cabinet; полигонов исходного материала: 192
+    Cabinet drawer drop pull.001 → 02_Carved_Cabinet; полигонов исходного материала: 192
+    Cabinet drawer drop pull.002 → 02_Carved_Cabinet; полигонов исходного материала: 192
+    Cabinet drawer drop pull.003 → 02_Carved_Cabinet; полигонов исходного материала: 192
+    Flask gilt foot → 02_Carved_Cabinet; полигонов исходного материала: 256
+    Flask fine gold edge → 02_Carved_Cabinet; полигонов исходного материала: 48
+    Flask fine gold edge.001 → 02_Carved_Cabinet; полигонов исходного материала: 48
+    Jar gold lid lip → 02_Carved_Cabinet; полигонов исходного материала: 384
+    Earring display stem → 02_Carved_Cabinet; полигонов исходного материала: 18
+    Earring display crossbar → 02_Carved_Cabinet; полигонов исходного материала: 18
+    Cabinet drop earring → 02_Carved_Cabinet; полигонов исходного материала: 160
+    Cabinet drop earring.001 → 02_Carved_Cabinet; полигонов исходного материала: 160
+    Earring display stem.001 → 02_Carved_Cabinet; полигонов исходного материала: 18
+    Earring display crossbar.001 → 02_Carved_Cabinet; полигонов исходного материала: 18
+    Cabinet drop earring.002 → 02_Carved_Cabinet; полигонов исходного материала: 160
+    Cabinet drop earring.003 → 02_Carved_Cabinet; полигонов исходного материала: 160
+    Screen sculpted crown foliage → 03_Three_Fold_Screen; полигонов исходного материала: 232
+    Screen sculpted crown foliage.001 → 03_Three_Fold_Screen; полигонов исходного материала: 232
+    Folding screen brass hinge → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Folding screen brass hinge.001 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Folding screen brass hinge.002 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Screen gilt inner string → 03_Three_Fold_Screen; полигонов исходного материала: 12
+    Screen gilt inner string.001 → 03_Three_Fold_Screen; полигонов исходного материала: 12
+    Screen sculpted crown foliage.002 → 03_Three_Fold_Screen; полигонов исходного материала: 232
+    Screen sculpted crown foliage.003 → 03_Three_Fold_Screen; полигонов исходного материала: 232
+    Folding screen brass hinge.003 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Folding screen brass hinge.004 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Folding screen brass hinge.005 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Screen gilt inner string.002 → 03_Three_Fold_Screen; полигонов исходного материала: 12
+    Screen gilt inner string.003 → 03_Three_Fold_Screen; полигонов исходного материала: 12
+    Screen sculpted crown foliage.004 → 03_Three_Fold_Screen; полигонов исходного материала: 232
+    Screen sculpted crown foliage.005 → 03_Three_Fold_Screen; полигонов исходного материала: 232
+    Folding screen brass hinge.006 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Folding screen brass hinge.007 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Folding screen brass hinge.008 → 03_Three_Fold_Screen; полигонов исходного материала: 80
+    Screen gilt inner string.004 → 03_Three_Fold_Screen; полигонов исходного материала: 12
+    Screen gilt inner string.005 → 03_Three_Fold_Screen; полигонов исходного материала: 12
+    Turned gold tassel crown.009 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.010 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.011 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.012 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.013 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.014 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.015 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Turned gold tassel crown.016 → 04_Rug_And_Pouf; полигонов исходного материала: 200
+    Pouf braided gold piping → 04_Rug_And_Pouf; полигонов исходного материала: 640
+    Pouf braided gold piping.001 → 04_Rug_And_Pouf; полигонов исходного материала: 640
+    Tassel collar.009 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.010 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.011 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.012 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.013 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.014 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.015 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Tassel collar.016 → 04_Rug_And_Pouf; полигонов исходного материала: 192
+    Pedestal knee acanthus → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.001 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.002 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.003 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.004 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.005 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.006 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal knee acanthus.007 → 05_Dragon_Pedestal; полигонов исходного материала: 232
+    Pedestal gilded rim → 05_Dragon_Pedestal; полигонов исходного материала: 512
+    Flask turned metal neck.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 160
+    Perfume faceted stopper.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 50
+    Flask turned metal neck.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 160
+    Perfume faceted stopper.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 50
+    Flask turned metal neck.003 → 06_Vanity_Cosmetics; полигонов исходного материала: 160
+    Perfume faceted stopper.003 → 06_Vanity_Cosmetics; полигонов исходного материала: 50
+    Lipstick gold mechanism → 06_Vanity_Cosmetics; полигонов исходного материала: 200
+    Palette machined metal cover → 06_Vanity_Cosmetics; полигонов исходного материала: 1512
+    Palette articulated hinge → 06_Vanity_Cosmetics; полигонов исходного материала: 24
+    Palette articulated hinge.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 24
+    Brush fluted brass ferrule → 06_Vanity_Cosmetics; полигонов исходного материала: 72
+    Brush fluted brass ferrule.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 72
+    Brush fluted brass ferrule.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 72
+    Brush fluted brass ferrule.003 → 06_Vanity_Cosmetics; полигонов исходного материала: 72
+    Brush fluted brass ferrule.004 → 06_Vanity_Cosmetics; полигонов исходного материала: 72
+    Brush fluted brass ferrule.005 → 06_Vanity_Cosmetics; полигонов исходного материала: 72
+    Flask gilt foot.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Flask fine gold edge.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Flask fine gold edge.003 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Flask gilt foot.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Flask fine gold edge.004 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Flask fine gold edge.005 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Flask gilt foot.003 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Flask fine gold edge.006 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Flask fine gold edge.007 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Jar gold lid lip.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 384
+    Jar gold lid lip.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 384
+    Pigment well retaining lip → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Pigment well retaining lip.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Pigment well retaining lip.002 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Pigment well retaining lip.003 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Pigment well retaining lip.004 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Pigment well retaining lip.005 → 06_Vanity_Cosmetics; полигонов исходного материала: 256
+    Palette botanical corner mount → 06_Vanity_Cosmetics; полигонов исходного материала: 232
+    Palette botanical corner mount.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 232
+    Palette lid golden rim → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Palette lid golden rim.001 → 06_Vanity_Cosmetics; полигонов исходного материала: 48
+    Porcelain gilded neck → 07_Porcelain_And_Blossoms; полигонов исходного материала: 384
+    Casket gilt claw foot → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 160
+    Casket gilt claw foot.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 160
+    Casket gilt claw foot.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 160
+    Casket gilt claw foot.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 160
+    Casket brass hinge barrel → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 24
+    Casket brass hinge barrel.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 24
+    Casket ornamental latch plate → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Leaf spray hairpin finial → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Leaf spray hairpin finial.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Leaf spray hairpin finial.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Leaf spray hairpin finial.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Turned gold tassel crown.017 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 200
+    Casket gold upper lip → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 24
+    Casket carved corner mount → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 48
+    Casket carved corner mount.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 48
+    Casket carved corner mount.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 48
+    Casket carved corner mount.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 48
+    Open clasp bail → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 72
+    Gold finger ring → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 224
+    Gold finger ring.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 224
+    Gold finger ring.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 224
+    Gemstone drop earring → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 192
+    Gemstone drop earring.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 192
+    Golden ornamental hairpin → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 18
+    Golden ornamental hairpin.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 18
+    Celestial hairpin halo → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 192
+    Golden ornamental hairpin.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 18
+    Phoenix hairpin feather → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Phoenix hairpin feather.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Phoenix hairpin feather.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Phoenix hairpin feather.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Phoenix hairpin feather.004 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fan pivot gold rosette → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 192
+    Tassel collar.017 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 192
+    Casket lid acanthus mount → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Casket lid acanthus mount.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Casket lid acanthus mount.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Casket lid acanthus mount.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Casket lid acanthus mount.004 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Casket lid acanthus mount.005 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 232
+    Lid filigree gold border → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 24
+    Vase golden undulating lip → 09_Personal_Boxes_And_Jade; полигонов исходного материала: 480
+    Trinket lid gilt string → 09_Personal_Boxes_And_Jade; полигонов исходного материала: 384
+    Small box gold string → 09_Personal_Boxes_And_Jade; полигонов исходного материала: 24
+    Bracelet in shallow dish → 09_Personal_Boxes_And_Jade; полигонов исходного материала: 320
+    Turned gold tassel crown.018 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 200
+    Tassel collar.018 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 192
+    Lantern gold roof finial → 11_Chinese_Lanterns; полигонов исходного материала: 160
+    Turned gold tassel crown.019 → 11_Chinese_Lanterns; полигонов исходного материала: 200
+    Lantern gold roof finial.001 → 11_Chinese_Lanterns; полигонов исходного материала: 160
+    Turned gold tassel crown.020 → 11_Chinese_Lanterns; полигонов исходного материала: 200
+    Lantern fine gold cornice → 11_Chinese_Lanterns; полигонов исходного материала: 288
+    Lantern fine gold cornice.001 → 11_Chinese_Lanterns; полигонов исходного материала: 288
+    Tassel collar.019 → 11_Chinese_Lanterns; полигонов исходного материала: 192
+    Lantern fine gold cornice.002 → 11_Chinese_Lanterns; полигонов исходного материала: 288
+    Lantern fine gold cornice.003 → 11_Chinese_Lanterns; полигонов исходного материала: 288
+    Tassel collar.020 → 11_Chinese_Lanterns; полигонов исходного материала: 192
+    Suspended lantern chain → 11_Chinese_Lanterns; полигонов исходного материала: 18
+
+==============================================================================
+6. Подставка для телефона — рельефное декоративное покрытие
+Исходная фотография: IMG_5822.jpeg; сохранённое имя: 06_relief_fabric_IMG_5822.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [80, 100, 1060, 1420].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Более выраженная полосовая карта рельефа исходного декоративного покрытия; Roughness около 0.49. Это материал подставки для телефона, а не фотография настоящей ткани, несмотря на служебное имя папки relief_fabric.
+Базовые файлы: Textures/06_relief_fabric_IMG_5822/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/06_relief_fabric_IMG_5822/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/06_relief_fabric_IMG_5822_Stages.psd.
+Исходные шейдеры Blender: 06 • embossed screen textile • IMG_5822; Embroidered screen insert 0; Embroidered screen insert 1; Embroidered screen insert 2.
+Итоговые шейдеры Blender: 01_Architecture_PBR_Atlas; 03_Three_Fold_Screen_PBR_Atlas.
+Конкретное применение: Left decorative brocade panel — рельефная вставка левой стены; Screen relief inset и варианты .001/.002 — три декоративные вставки ширмы. Вставки ширмы сочетают фактуру этой фотографии с отдельным декоративным рисунком Plum_And_Birds.png.
+Финиш: собственные цвет/шероховатость/Normal и запечённый AO; отдельный агрессивный Edge Wear/сколы не добавлялись этому типу поверхности. Геометрические золотые/деревянные детали рядом обрабатывались своими материалами.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: 06 • embossed screen textile • IMG_5822
+    Left decorative brocade panel → 01_Architecture; полигонов исходного материала: 98
+  Материал: Embroidered screen insert 0
+    Screen relief inset → 03_Three_Fold_Screen; полигонов исходного материала: 98
+  Материал: Embroidered screen insert 1
+    Screen relief inset.001 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+  Материал: Embroidered screen insert 2
+    Screen relief inset.002 → 03_Three_Fold_Screen; полигонов исходного материала: 98
+
+==============================================================================
+7. Дверной плинтус — фактурные деревянные элементы
+Исходная фотография: IMG_5832.jpeg; сохранённое имя: 07_ribbed_surface_IMG_5832.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [70, 60, 1060, 1440].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Более заметная фактура плинтуса, средняя Roughness 0.42; направление задано UV конкретных карнизов.
+Базовые файлы: Textures/07_ribbed_surface_IMG_5832/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/07_ribbed_surface_IMG_5832/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/07_ribbed_surface_IMG_5832_Stages.psd.
+Исходные шейдеры Blender: 07 • fluted carved mouldings • IMG_5832.
+Итоговые шейдеры Blender: 01_Architecture_PBR_Atlas.
+Конкретное применение: Rear fluted timber cornice, Left fluted timber cornice и их варианты .001; Left lower fluted dado — верхние фактурные деревянные карнизы и нижний деревянный пояс левой стены.
+Финиш материала «07 • fluted carved mouldings • IMG_5832»: Edge Wear/Curvature/Dirt/Scratches/Roughness Variation/Material Damage/AO, тип wood; параметр глубины микроповреждений 100 мкм. Повреждения редкие, ограничены масками конкретной геометрии, а не глобальным шумом.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: 07 • fluted carved mouldings • IMG_5832
+    Rear fluted timber cornice → 01_Architecture; полигонов исходного материала: 98
+    Left fluted timber cornice → 01_Architecture; полигонов исходного материала: 98
+    Rear fluted timber cornice.001 → 01_Architecture; полигонов исходного материала: 98
+    Left fluted timber cornice.001 → 01_Architecture; полигонов исходного материала: 98
+    Left lower fluted dado → 01_Architecture; полигонов исходного материала: 98
+
+==============================================================================
+8. Красная ткань — текстиль будуара
+Исходная фотография: IMG_5760.jpeg; сохранённое имя: 08_red_fabric_IMG_5760.jpeg
+Обрезка (left, top, right, bottom) в пикселях исходника: [90, 100, 1060, 1400].
+Операции: обрезка фона/краёв → размер 2048² → нормализация света → цветокоррекция по палитре → Offset 1024 px по X и Y → устранение граничного скачка → проверка 3×3 → отдельные технические карты.
+Мелкое переплетение сохранено в фотографических картах; базовая Roughness около 0.65. Отдельные шейдеры варьируют цвет, sheen, прозрачность и масштаб UV под тип ткани. Складки, слои и крупные украшения являются геометрией.
+Базовые файлы: Textures/08_red_fabric_IMG_5760/BaseColor.png, Height.png, Normal.png, Roughness.png.
+Стадии: Texture_Process/08_red_fabric_IMG_5760/02_crop.png; 03_light_color.png; 04_offset_seam.png; 05_seamless.png; 06_tile_3x3.jpg. Оригиналы — Source_Photos/.
+Многослойный файл: Layered_PSD/08_red_fabric_IMG_5760_Stages.psd.
+Исходные шейдеры Blender: Curtain deep crimson velvet • own photo; Ivory translucent inner curtain • own weave; Crimson velvet underlayer; Muted rose silk • own fabric; Burgundy embroidered silk • own fabric; Transparent gold embroidered rose gauze; Soft burgundy velvet lining; Lotus carpet • photo weave + pigment ornament; Crimson upholstery brocade • photo based; Glowing painted lantern silk.
+Итоговые шейдеры Blender: 02_Carved_Cabinet_PBR_Atlas; 04_Rug_And_Pouf_PBR_Atlas; 08_Jewellery_Casket_And_Fan_PBR_Atlas; 10_Lotus_Wall_Scroll_PBR_Atlas; 11_Chinese_Lanterns_PBR_Atlas; C_Curtains_Rebuilt_PBR_Atlas; D_Gown_Rebuilt_PBR_Atlas.
+Конкретное применение: Слои юбки, мягкий лиф, перекрёстный воротник, широкие рукава, пояс, полупрозрачная накидка и шлейф платья; наружные красные шторы, светлая внутренняя занавеска, кисточки; ковёр, обивка и подушка пуфика; мягкая отделка шкатулки и подставки ожерелья; тканевые панели фонарей. Цветовые варианты и прозрачность созданы из одного собственного источника. Орнаменты фениксов, лотоса и ветвей добавлены отдельно поверх фотографической основы.
+Финиш: собственные цвет/шероховатость/Normal и запечённый AO; отдельный агрессивный Edge Wear/сколы не добавлялись этому типу поверхности. Геометрические золотые/деревянные детали рядом обрабатывались своими материалами.
+Финальные файлы по перечисленным атласам: Baked_PBR/<коллекция>/BaseColor.png, Roughness.png, Normal_OpenGL.png, Metallic.png, AO.png, маски и дополнительные каналы. Для крупных архитектуры и платья — 4096², остальные — 2048². Технические файлы — 16 бит.
+Точный список назначений исходного шейдера (объекты/части, названия сохранены в финальном BLEND):
+  Материал: Curtain deep crimson velvet • own photo
+    Continuous softly gathered velvet → C_Curtains_Rebuilt; полигонов исходного материала: 16908
+    Continuous softly gathered velvet.001 → C_Curtains_Rebuilt; полигонов исходного материала: 16908
+  Материал: Ivory translucent inner curtain • own weave
+    Fine continuous translucent voile → C_Curtains_Rebuilt; полигонов исходного материала: 13128
+  Материал: Crimson velvet underlayer
+    Fine silk tassel fringe → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.001 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.002 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.003 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.004 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.005 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.006 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.007 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.008 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.009 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.010 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.011 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.012 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.013 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.014 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.015 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.016 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.017 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.018 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.019 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.020 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.021 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.022 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.023 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.024 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.025 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.026 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.027 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.028 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.029 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.030 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.031 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.032 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.033 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.034 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.035 → C_Curtains_Rebuilt; полигонов исходного материала: 36
+    Soft full skirt layer 1 → D_Gown_Rebuilt; полигонов исходного материала: 18848
+    Fine silk tassel fringe.036 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.037 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.038 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.039 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.040 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.041 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.042 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.043 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.044 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.045 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.046 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.047 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.048 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.049 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.050 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.051 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.052 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.053 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.054 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.055 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.056 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.057 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.058 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.059 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.060 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.061 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.062 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.063 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.064 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.065 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.066 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.067 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.068 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.069 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.070 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.071 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.072 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.073 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.074 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.075 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.076 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.077 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.078 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.079 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.080 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.081 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.082 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.083 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.084 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.085 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.086 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.087 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.088 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.089 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.090 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.091 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.092 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.093 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.094 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.095 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.096 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.097 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.098 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.099 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.100 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.101 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.102 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.103 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.104 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.105 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.106 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.107 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.108 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.109 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.110 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.111 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.112 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.113 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.114 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.115 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.116 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.117 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.118 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.119 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.120 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.121 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.122 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.123 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.124 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.125 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.126 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.127 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.128 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.129 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.130 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.131 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.132 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.133 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.134 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.135 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.136 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.137 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.138 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.139 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.140 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.141 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.142 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.143 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.144 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.145 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.146 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.147 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.148 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.149 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.150 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.151 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.152 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.153 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.154 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.155 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.156 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.157 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.158 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.159 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.160 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.161 → D_Gown_Rebuilt; полигонов исходного материала: 36
+    Fine silk tassel fringe.162 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.163 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.164 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.165 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.166 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.167 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.168 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.169 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.170 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.171 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.172 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.173 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.174 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.175 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.176 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.177 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.178 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.179 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.180 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.181 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.182 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.183 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.184 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.185 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.186 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.187 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.188 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.189 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.190 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.191 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.192 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.193 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.194 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.195 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.196 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.197 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.198 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.199 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.200 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.201 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.202 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.203 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.204 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.205 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.206 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.207 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.208 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.209 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.210 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.211 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.212 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.213 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.214 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.215 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.216 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.217 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.218 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.219 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.220 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.221 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.222 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.223 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.224 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.225 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.226 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.227 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.228 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.229 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.230 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.231 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.232 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.233 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.234 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.235 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.236 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.237 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.238 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.239 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.240 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.241 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.242 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.243 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.244 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.245 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.246 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.247 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.248 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.249 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.250 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.251 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.252 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.253 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.254 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.255 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.256 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.257 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.258 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.259 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.260 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.261 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.262 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.263 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.264 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.265 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.266 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.267 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.268 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.269 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.270 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.271 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.272 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.273 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.274 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.275 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.276 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.277 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.278 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.279 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.280 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.281 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.282 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.283 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.284 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.285 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.286 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.287 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.288 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.289 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.290 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.291 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.292 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.293 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.294 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.295 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.296 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.297 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.298 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.299 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.300 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.301 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.302 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.303 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.304 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.305 → 04_Rug_And_Pouf; полигонов исходного материала: 36
+    Fine silk tassel fringe.306 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.307 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.308 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.309 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.310 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.311 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.312 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.313 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.314 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.315 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.316 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.317 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.318 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.319 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.320 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.321 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.322 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Fine silk tassel fringe.323 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 36
+    Scroll narrow silk border → 10_Lotus_Wall_Scroll; полигонов исходного материала: 12
+    Scroll narrow silk border.001 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 12
+    Scroll hanging silk cord → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.324 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.325 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.326 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.327 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.328 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.329 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.330 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.331 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.332 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.333 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.334 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.335 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.336 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.337 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.338 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.339 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.340 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.341 → 10_Lotus_Wall_Scroll; полигонов исходного материала: 36
+    Fine silk tassel fringe.342 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.343 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.344 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.345 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.346 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.347 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.348 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.349 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.350 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.351 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.352 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.353 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.354 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.355 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.356 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.357 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.358 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.359 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.360 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.361 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.362 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.363 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.364 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.365 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.366 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.367 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.368 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.369 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.370 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.371 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.372 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.373 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.374 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.375 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.376 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+    Fine silk tassel fringe.377 → 11_Chinese_Lanterns; полигонов исходного материала: 36
+  Материал: Muted rose silk • own fabric
+    Soft full skirt layer 2 → D_Gown_Rebuilt; полигонов исходного материала: 18848
+    Overlapping Chinese cross collar → D_Gown_Rebuilt; полигонов исходного материала: 1228
+    Overlapping Chinese cross collar.001 → D_Gown_Rebuilt; полигонов исходного материала: 1228
+    Broad bowed rose overskirt → D_Gown_Rebuilt; полигонов исходного материала: 7100
+    Broad bowed rose overskirt.001 → D_Gown_Rebuilt; полигонов исходного материала: 7100
+  Материал: Burgundy embroidered silk • own fabric
+    Soft full skirt layer 3 → D_Gown_Rebuilt; полигонов исходного материала: 18848
+    Tailored soft hollow bodice → D_Gown_Rebuilt; полигонов исходного материала: 6640
+    Soft wide falling sleeve → D_Gown_Rebuilt; полигонов исходного материала: 7288
+    Soft wide falling sleeve.001 → D_Gown_Rebuilt; полигонов исходного материала: 7288
+    Pooled embroidered silk train → D_Gown_Rebuilt; полигонов исходного материала: 18848
+    Wide embroidered imperial belt → D_Gown_Rebuilt; полигонов исходного материала: 2104
+  Материал: Transparent gold embroidered rose gauze
+    Broad transparent embroidered cape → D_Gown_Rebuilt; полигонов исходного материала: 17848
+    Broad transparent embroidered cape.001 → D_Gown_Rebuilt; полигонов исходного материала: 17848
+  Материал: Soft burgundy velvet lining
+    Velvet necklace display → 02_Carved_Cabinet; полигонов исходного материала: 288
+    Soft fitted velvet casket tray → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Velvet covered divider → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Velvet covered divider.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+    Rolled ring cushion → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 200
+    Rolled ring cushion.001 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 200
+    Rolled ring cushion.002 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 200
+    Rolled ring cushion.003 → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 200
+    Lid inset red silk cushion → 08_Jewellery_Casket_And_Fan; полигонов исходного материала: 98
+  Материал: Lotus carpet • photo weave + pigment ornament
+    Woven floral carpet → 04_Rug_And_Pouf; полигонов исходного материала: 98
+  Материал: Crimson upholstery brocade • photo based
+    Round padded pouf upholstery → 04_Rug_And_Pouf; полигонов исходного материала: 400
+    Soft convex pouf cushion → 04_Rug_And_Pouf; полигонов исходного материала: 3724
+  Материал: Glowing painted lantern silk
+    Illuminated painted lantern panel → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.001 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.002 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.003 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.004 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.005 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.006 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.007 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.008 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.009 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.010 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+    Illuminated painted lantern panel.011 → 11_Chinese_Lanterns; полигонов исходного материала: 1
+
+ДОПОЛНИТЕЛЬНЫЕ КАНАЛЫ И ПЕРЕНОС
+Opacity_RGBA использует фактическую alpha. IOR.png хранит IOR/3; Emission_Half.png — линейное свечение/2. Готовый скрипт импорта восстанавливает эти каналы автоматически, так как FBX не стандартизует все параметры Principled BSDF.
+Masks_Edge_Dirt_Scratches: R=Edge Wear, G=Dirt, B=Scratches. Masks_Damage_Curvature_Roughness: R=Damage, G=знаковая Curvature с 0.5 как нейтралью, B=вариация Roughness с 0.5 как нейтралью.
+Normal_OpenGL — tangent-space; WorldNormal_BlenderZup и Position_BlenderZup трёх Painter-объектов являются настоящими Blender mesh maps. После переориентации осей FBX их следует пересчитать в Painter, если будет выполняться этап именно этой программы.
+В готовом BLEND все файловые текстуры упакованы. Внешние файлы опубликованы отдельно для редактирования и FBX. Исходные тайловые фотографии и уникальные атласы не подменяют друг друга.

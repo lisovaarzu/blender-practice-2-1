@@ -1,0 +1,4 @@
+Красная ткань: шторы, пуфик, ковёр
+Стадии: 01 исходник; 02 обрезка; 03 свет и цвет; 04 смещение с швом; 05 периодизация; 06 проверка 3×3.
+Обработка: process.py, Python/Pillow/NumPy/SciPy. Настоящий многослойный PSD дополнительно создан ImageMagick в Report_Materials/Layered_PSD; Photoshop не запускался.
+Карты находятся в Textures/08_red_fabric_IMG_5760; настройки обработки — processing_log.json.

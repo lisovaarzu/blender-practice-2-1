@@ -1,0 +1,75 @@
+{
+  "visible_room_triangles": 1790062,
+  "individual_room_meshes": 2223,
+  "collections": {
+    "01_Architecture": {
+      "triangles": 14984,
+      "objects": 110
+    },
+    "02_Carved_Cabinet": {
+      "triangles": 90140,
+      "objects": 110
+    },
+    "03_Three_Fold_Screen": {
+      "triangles": 11064,
+      "objects": 66
+    },
+    "04_Rug_And_Pouf": {
+      "triangles": 31476,
+      "objects": 295
+    },
+    "05_Dragon_Pedestal": {
+      "triangles": 6976,
+      "objects": 22
+    },
+    "06_Vanity_Cosmetics": {
+      "triangles": 53708,
+      "objects": 129
+    },
+    "07_Porcelain_And_Blossoms": {
+      "triangles": 38672,
+      "objects": 272
+    },
+    "08_Jewellery_Casket_And_Fan": {
+      "triangles": 24670,
+      "objects": 163
+    },
+    "09_Personal_Boxes_And_Jade": {
+      "triangles": 5324,
+      "objects": 8
+    },
+    "10_Lotus_Wall_Scroll": {
+      "triangles": 2444,
+      "objects": 26
+    },
+    "11_Chinese_Lanterns": {
+      "triangles": 9444,
+      "objects": 82
+    },
+    "A_Vanity_Rebuilt": {
+      "triangles": 41312,
+      "objects": 109
+    },
+    "B_Mirror_Rebuilt": {
+      "triangles": 148512,
+      "objects": 374
+    },
+    "C_Curtains_Rebuilt": {
+      "triangles": 102972,
+      "objects": 58
+    },
+    "D_Gown_Rebuilt": {
+      "triangles": 408080,
+      "objects": 395
+    },
+    "E_Dragon_Replacement": {
+      "triangles": 800284,
+      "objects": 4
+    }
+  },
+  "external_studio_ground_excluded": true,
+  "original_photos_retained": true,
+  "all_room_effects_baked": true,
+  "Substance_Painter_executed": false,
+  "status": "Preliminary material review; not a final report or GitHub publication"
+}

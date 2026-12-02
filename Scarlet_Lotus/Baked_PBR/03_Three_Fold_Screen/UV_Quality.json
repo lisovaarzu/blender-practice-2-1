@@ -1,0 +1,10 @@
+{
+  "sum_of_uv_triangle_areas": 0.7582270503044128,
+  "zero_area_uv_triangles": 48,
+  "triangles": 11064,
+  "all_uv_finite": true,
+  "uv_bounds": [
+    0.0024142602924257517,
+    0.997585654258728
+  ]
+}

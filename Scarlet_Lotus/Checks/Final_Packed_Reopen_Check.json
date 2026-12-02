@@ -1,0 +1,2030 @@
+{
+  "test": "Reopened final packed BLEND from isolated directory with no external texture folders; decoded every file image one by one",
+  "blender": "4.3.2",
+  "packed_images": 126,
+  "external_image_paths_present": 0,
+  "images": [
+    {
+      "image": "BaseColor.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1743706,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.22352942824363708,
+        0.03921568766236305,
+        0.019607843831181526,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1621357,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.062745101749897,
+        0.05490196496248245,
+        0.05098039656877518,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1306650,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6431372761726379,
+        0.3686274588108063,
+        0.0941176563501358,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4389292,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5254902243614197,
+        0.01568627543747425,
+        0.03529411926865578,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2654034,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4235294461250305,
+        0.2039215862751007,
+        0.09019608050584793,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4024064,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6784313917160034,
+        0.5490196347236633,
+        0.4235294461250305,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.006",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2551077,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.30980393290519714,
+        0.05098039656877518,
+        0.04313725605607033,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.007",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2310107,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.24313727021217346,
+        0.05882353335618973,
+        0.027450982481241226,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.008",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 13874252,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.009",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3983896,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.010",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4702932,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.011",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4997392,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.44705885648727417,
+        0.011764707043766975,
+        0.02352941408753395,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.012",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4304340,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.12941177189350128,
+        0.11764706671237946,
+        0.1098039299249649,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.013",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2119027,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.014",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1170714,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.015",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4244064,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.016",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1123930,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.017",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1390538,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.8666667342185974,
+        0.8078432083129883,
+        0.6941176652908325,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.018",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4972660,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6313725709915161,
+        0.08235294371843338,
+        0.08235294371843338,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.019",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3298970,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.020",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3949361,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.021",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 5704903,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6941176652908325,
+        0.5647059082984924,
+        0.4274510145187378,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.022",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 19850446,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.023",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 761260,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3190294,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3599158,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 319565,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4024504,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 6918087,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 9998337,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4419645,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 10570026,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 7196732,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 5649046,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 391110,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 7108389,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 29528,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 11702,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.4000000059604645,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 86628,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 18739,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 167274,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 25186,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.006",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 120363,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.007",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 352656,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Emission_Half.png",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 453302,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Emission_Half.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 117341,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6500037908554077,
+        0.2209964096546173,
+        0.04875257611274719,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "IOR.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 115178,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "IOR.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 349066,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 145191,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 32345,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 31525,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 24673,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 133598,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 45551,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.006",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 222791,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.007",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 25715,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.008",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 10222,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.009",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 15620,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.010",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 196152,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.011",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1230710,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.012",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 11270,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.013",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 2759369,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.014",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 345408,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1370980,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4941176772117615,
+        0.49803924560546875,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 17352,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.49803924560546875,
+        0.49803924560546875,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 531646,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.49803924560546875,
+        0.501960813999176,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3799208,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.501960813999176,
+        0.501960813999176,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2501331,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5098039507865906,
+        0.4745098352432251,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4906941,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5137255191802979,
+        0.529411792755127,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.006",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3019536,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4941176772117615,
+        0.4862745404243469,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.007",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2522679,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.49803924560546875,
+        0.49803924560546875,
+        0.9960784912109375,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 49595807,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 12120954,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 14155167,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 12015869,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.461692214012146,
+        0.4914015531539917,
+        0.991348147392273,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 10897681,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.49971771240234375,
+        0.5002822875976562,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 11239773,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.006",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 11139497,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.007",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 10989968,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.008",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 7911778,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.009",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 3384343,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.3960021436214447,
+        0.5282825827598572,
+        0.9878538250923157,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.010",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 12224565,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5002212524414062,
+        0.5000228881835938,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.011",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 7113722,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.012",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 10081697,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.013",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 14676591,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4762340784072876,
+        0.5137407779693604,
+        0.9918516874313354,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.014",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 45613595,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.015",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 4518227,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.5000076293945312,
+        0.5000076293945312,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Opacity_RGBA.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 98306,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Opacity_RGBA.png.001",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 1413795,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 810282,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.29411765933036804,
+        0.29411765933036804,
+        0.29411765933036804,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 729206,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.1882353127002716,
+        0.1882353127002716,
+        0.1882353127002716,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 587077,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.26274511218070984,
+        0.26274511218070984,
+        0.26274511218070984,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1885167,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6392157077789307,
+        0.6392157077789307,
+        0.6392157077789307,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1233025,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.40392160415649414,
+        0.40392160415649414,
+        0.40392160415649414,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1881702,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.760784387588501,
+        0.760784387588501,
+        0.760784387588501,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.006",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1070820,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4941176772117615,
+        0.4941176772117615,
+        0.4941176772117615,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.007",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 951409,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.4235294461250305,
+        0.4235294461250305,
+        0.4235294461250305,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.008",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 21908450,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.009",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 6000163,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.010",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 6110190,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.011",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 5412909,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.8180666565895081,
+        0.8180666565895081,
+        0.8180666565895081,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.012",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 6178461,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.23324941098690033,
+        0.23324941098690033,
+        0.23324941098690033,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.013",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2433444,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.014",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 966248,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.015",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 8750877,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.016",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2089993,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.017",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 1163228,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.8699931502342224,
+        0.8699931502342224,
+        0.8699931502342224,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.018",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 5912312,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.6431983113288879,
+        0.6431983113288879,
+        0.6431983113288879,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.019",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 8015955,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.020",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 6646749,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.021",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 6323571,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.7701380848884583,
+        0.7701380848884583,
+        0.7701380848884583,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.022",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 19486900,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.023",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 2875795,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenTint.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 174661,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 11569,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 39510,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 158119,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.003",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 12265,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.004",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 13640,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.005",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 68560,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.006",
+      "width": 4096,
+      "height": 4096,
+      "packed_bytes": 2660800,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SpecularLevel.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 393892,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SpecularLevel.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 758176,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Transmission.png",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 16808,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Transmission.png.001",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 29796,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Transmission.png.002",
+      "width": 2048,
+      "height": 2048,
+      "packed_bytes": 116436,
+      "external_path_exists": false,
+      "decoded_pixel": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "color_space": "Non-Color"
+    }
+  ],
+  "visible_room_triangles_evaluated": 1790062,
+  "individual_room_meshes": 2223,
+  "collections": {
+    "A_Vanity_Rebuilt": {
+      "objects": 109,
+      "triangles": 41312
+    },
+    "B_Mirror_Rebuilt": {
+      "objects": 374,
+      "triangles": 148512
+    },
+    "C_Curtains_Rebuilt": {
+      "objects": 58,
+      "triangles": 102972
+    },
+    "D_Gown_Rebuilt": {
+      "objects": 395,
+      "triangles": 408080
+    },
+    "E_Dragon_Replacement": {
+      "objects": 4,
+      "triangles": 800284
+    },
+    "01_Architecture": {
+      "objects": 110,
+      "triangles": 14984
+    },
+    "02_Carved_Cabinet": {
+      "objects": 110,
+      "triangles": 90140
+    },
+    "03_Three_Fold_Screen": {
+      "objects": 66,
+      "triangles": 11064
+    },
+    "04_Rug_And_Pouf": {
+      "objects": 295,
+      "triangles": 31476
+    },
+    "05_Dragon_Pedestal": {
+      "objects": 22,
+      "triangles": 6976
+    },
+    "06_Vanity_Cosmetics": {
+      "objects": 129,
+      "triangles": 53708
+    },
+    "07_Porcelain_And_Blossoms": {
+      "objects": 272,
+      "triangles": 38672
+    },
+    "08_Jewellery_Casket_And_Fan": {
+      "objects": 163,
+      "triangles": 24670
+    },
+    "09_Personal_Boxes_And_Jade": {
+      "objects": 8,
+      "triangles": 5324
+    },
+    "10_Lotus_Wall_Scroll": {
+      "objects": 26,
+      "triangles": 2444
+    },
+    "11_Chinese_Lanterns": {
+      "objects": 82,
+      "triangles": 9444
+    }
+  },
+  "heaviest_objects": [
+    {
+      "object": "CC0 Chinese dragon • Grab3D",
+      "group": "E_Dragon_Replacement",
+      "evaluated_triangles": 800000,
+      "modifiers": []
+    },
+    {
+      "object": "Shallow gold dragon crest • derivative of CC0 asset",
+      "group": "02_Carved_Cabinet",
+      "evaluated_triangles": 64000,
+      "modifiers": []
+    },
+    {
+      "object": "Soft full skirt layer 1",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 37696,
+      "modifiers": []
+    },
+    {
+      "object": "Soft full skirt layer 2",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 37696,
+      "modifiers": []
+    },
+    {
+      "object": "Soft full skirt layer 3",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 37696,
+      "modifiers": []
+    },
+    {
+      "object": "Pooled embroidered silk train",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 37696,
+      "modifiers": []
+    },
+    {
+      "object": "Broad transparent embroidered cape",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 35696,
+      "modifiers": []
+    },
+    {
+      "object": "Broad transparent embroidered cape.001",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 35696,
+      "modifiers": []
+    },
+    {
+      "object": "Continuous softly gathered velvet",
+      "group": "C_Curtains_Rebuilt",
+      "evaluated_triangles": 33816,
+      "modifiers": []
+    },
+    {
+      "object": "Continuous softly gathered velvet.001",
+      "group": "C_Curtains_Rebuilt",
+      "evaluated_triangles": 33816,
+      "modifiers": []
+    },
+    {
+      "object": "Fine continuous translucent voile",
+      "group": "C_Curtains_Rebuilt",
+      "evaluated_triangles": 26256,
+      "modifiers": []
+    },
+    {
+      "object": "Soft wide falling sleeve",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 14576,
+      "modifiers": []
+    },
+    {
+      "object": "Soft wide falling sleeve.001",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 14576,
+      "modifiers": []
+    },
+    {
+      "object": "Broad bowed rose overskirt",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 14200,
+      "modifiers": []
+    },
+    {
+      "object": "Broad bowed rose overskirt.001",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 14200,
+      "modifiers": []
+    },
+    {
+      "object": "Tailored soft hollow bodice",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 13280,
+      "modifiers": []
+    },
+    {
+      "object": "Soft convex pouf cushion",
+      "group": "04_Rug_And_Pouf",
+      "evaluated_triangles": 7448,
+      "modifiers": []
+    },
+    {
+      "object": "Wide embroidered imperial belt",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 4208,
+      "modifiers": []
+    },
+    {
+      "object": "Palette machined metal cover",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 3444,
+      "modifiers": []
+    },
+    {
+      "object": "Fine scalloped train border",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Individual natural brush hairs",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Individual natural brush hairs.001",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Individual natural brush hairs.002",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Individual natural brush hairs.003",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Individual natural brush hairs.004",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Individual natural brush hairs.005",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2640,
+      "modifiers": []
+    },
+    {
+      "object": "Overlapping Chinese cross collar",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 2456,
+      "modifiers": []
+    },
+    {
+      "object": "Overlapping Chinese cross collar.001",
+      "group": "D_Gown_Rebuilt",
+      "evaluated_triangles": 2456,
+      "modifiers": []
+    },
+    {
+      "object": "Slanted scarlet lipstick bullet",
+      "group": "06_Vanity_Cosmetics",
+      "evaluated_triangles": 2456,
+      "modifiers": []
+    },
+    {
+      "object": "Moulded gold frame",
+      "group": "B_Mirror_Rebuilt",
+      "evaluated_triangles": 2048,
+      "modifiers": []
+    }
+  ],
+  "nonfinite_uv_components": 0,
+  "nonfinite_vertex_components": 0,
+  "nonfinite_polygon_normals": 0,
+  "triangles_area_below_1e_14_m2": 11024,
+  "cameras": 16,
+  "lights": 22,
+  "all_cameras_and_lights_retained": true,
+  "new_renders_created": false
+}

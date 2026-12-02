@@ -1,0 +1,330 @@
+[
+  {
+    "material": "01_floor_IMG_5802",
+    "original_file": "Source/originals/01_floor_IMG_5802.jpeg",
+    "sha256": "4601b2722522694debc18a717e8f377eb143dad9f6dc1e808ed2de386b75bb91",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 13,
+        "maximum": 143,
+        "sha256": "def932a4211b2539d91278c4008161e8a71d5742d25f9414ff49dc66987e1707"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 68,
+        "maximum": 134,
+        "sha256": "47545b009f0e5910e8ab5c52391bf251c4d265199e37f018f1b649a7bde97610"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 87,
+        "maximum": 254,
+        "sha256": "a71601f6300118e8d1e683d9dbca829797901b3f692718dd9db20451dace4ad9"
+      }
+    }
+  },
+  {
+    "material": "02_wood_IMG_5805",
+    "original_file": "Source/originals/02_wood_IMG_5805.jpeg",
+    "sha256": "2a7f615440e573f19d91a4f249b022bb5464a8e4b3a553e534176de08ace05e1",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 4,
+        "maximum": 81,
+        "sha256": "b46f498a5af321367c19634059a2d86960dcd3ed45fe23b95889009fe99d5200"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 66,
+        "maximum": 87,
+        "sha256": "99ae224d009542c56e00060fd0e707faf57952a91b5508f7c4416bf259df417d"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 116,
+        "maximum": 254,
+        "sha256": "4bf4b8e469acf3009398a0ac21b2f9aedbc6cf512bd3f7149c5146207ebe0fe8"
+      }
+    }
+  },
+  {
+    "material": "03_plaster_IMG_5806",
+    "original_file": "Source/originals/03_plaster_IMG_5806.jpeg",
+    "sha256": "ea60a3892731795098757a17f8d32733ab5ea9f6d96aca405fca49eac9d4cc4a",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 86,
+        "maximum": 236,
+        "sha256": "9b293ce8279498b342b49641fb0977b729dc8e513a6b3297074492f5ca93e9a1"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 151,
+        "maximum": 241,
+        "sha256": "a1dbad422817447c93b2bd7c8ed9b8936f2d7e026e006084b3c5759f2a5ae35c"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 62,
+        "maximum": 254,
+        "sha256": "ac9f160c1f116d70c03fd18f040ea2f9d75bcda95a375208fa19ca196b3108c0"
+      }
+    }
+  },
+  {
+    "material": "04_dark_marble_IMG_5804",
+    "original_file": "Source/originals/04_dark_marble_IMG_5804.jpeg",
+    "sha256": "a66444562dfae2b2907c81757d6187f1d55b97cd75e883939ece01bc2f61fd26",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 6,
+        "maximum": 28,
+        "sha256": "ecc159971fe7347978a9481dd74e954c5602808673d10360ce57f97ecc7e3356"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 34,
+        "maximum": 64,
+        "sha256": "8234186ee29943a02120c90957f97fef755633650f0e918c5ece820c6c7d106e"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 126,
+        "maximum": 255,
+        "sha256": "2a9b28c08d0f68099aa305b0504b666e90d0b70524e8685569dee04839df18cd"
+      }
+    }
+  },
+  {
+    "material": "05_gold_metal_IMG_5816",
+    "original_file": "Source/originals/05_gold_metal_IMG_5816.jpeg",
+    "sha256": "1dc2a56e53d780e04c4763f5e0b81b1685bdb4801c6b39f46aabfdbb4e59f622",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 20,
+        "maximum": 223,
+        "sha256": "e8f807f1eb69ad8eb8e062dd8549c0bc502a83a83b698c0efb7818a9cd79f5ac"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 57,
+        "maximum": 87,
+        "sha256": "74a0d37279a3ed44eddd7372745cb5acccedc5120d2c2ea534771442982a9f03"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 124,
+        "maximum": 255,
+        "sha256": "4e969b805abba6653429dfcad460886e3f5acddab029a700e8368808a85ea63b"
+      }
+    }
+  },
+  {
+    "material": "06_relief_fabric_IMG_5822",
+    "original_file": "Source/originals/06_relief_fabric_IMG_5822.jpeg",
+    "sha256": "a78b6eeb765b27b959190b1d9e511a3faf96407389f1c6238a37cf5139b028ba",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 6,
+        "maximum": 141,
+        "sha256": "ab34cdae4fd50eb4d49a631545105561cc198860d5e49fc9ef3520cc40226d41"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 109,
+        "maximum": 145,
+        "sha256": "d8218c381524b4b410a4c7278fedb57b5b5d86ff63cc46690d859453fc4c93f5"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 79,
+        "maximum": 254,
+        "sha256": "01cba3827ea23b9875868541351eae2252976daae92355ba257713b36fc13272"
+      }
+    }
+  },
+  {
+    "material": "07_ribbed_surface_IMG_5832",
+    "original_file": "Source/originals/07_ribbed_surface_IMG_5832.jpeg",
+    "sha256": "7671bcaeb068d4250b830189b809e051f366d389689c058967762bd1163cad5c",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 2,
+        "maximum": 99,
+        "sha256": "6471ea7f20168921d8497772285f7f4328320e433aa5e34f8be7faad559a9bfe"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 91,
+        "maximum": 130,
+        "sha256": "d2afd34066d170b5f95138a2d3c890ee71c7a5df31e5cd2a36564570cc3343f4"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 81,
+        "maximum": 254,
+        "sha256": "15cf17dc14a8941c11abc70a1e4428f40725e4c89387e1dc55eeb224ce7ef34d"
+      }
+    }
+  },
+  {
+    "material": "08_red_fabric_IMG_5760",
+    "original_file": "Source/originals/08_red_fabric_IMG_5760.jpeg",
+    "sha256": "9cf97f66dd0163cfa4d45f11793e10dcfd30e9a118aefdca9826e351a9399baf",
+    "original_pixels": [
+      1152,
+      1536
+    ],
+    "maps": {
+      "BaseColor": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 1,
+        "maximum": 238,
+        "sha256": "0a3408c60d62444bb1d9307bc18f2a30458893191390fa0cd6446b9287f0fc76"
+      },
+      "Roughness": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "L",
+        "minimum": 120,
+        "maximum": 226,
+        "sha256": "34b4130ef60dad866aec9a7e7efd00aacae14be510271d031f659cb605df083a"
+      },
+      "Normal": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "mode": "RGB",
+        "minimum": 87,
+        "maximum": 254,
+        "sha256": "7c3c539615c221f82040b5940e0f5fa050a3686764494acf2df6485bf22aa11c"
+      }
+    }
+  }
+]

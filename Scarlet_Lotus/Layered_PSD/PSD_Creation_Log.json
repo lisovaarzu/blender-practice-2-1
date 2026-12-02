@@ -1,0 +1,122 @@
+[
+  {
+    "file": "01_floor_IMG_5802_Stages.psd",
+    "bytes": 17803721,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|990x1310",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 27.2
+  },
+  {
+    "file": "02_wood_IMG_5805_Stages.psd",
+    "bytes": 17409092,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|1010x1340",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 22.51
+  },
+  {
+    "file": "03_plaster_IMG_5806_Stages.psd",
+    "bytes": 32758585,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|1030x1380",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 23.33
+  },
+  {
+    "file": "04_dark_marble_IMG_5804_Stages.psd",
+    "bytes": 12895507,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|940x1150",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 270.19
+  },
+  {
+    "file": "06_relief_fabric_IMG_5822_Stages.psd",
+    "bytes": 18521103,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|980x1320",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 131.01
+  },
+  {
+    "file": "07_ribbed_surface_IMG_5832_Stages.psd",
+    "bytes": 18639213,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|990x1380",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 8.97
+  },
+  {
+    "file": "08_red_fabric_IMG_5760_Stages.psd",
+    "bytes": 29330236,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|970x1300",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 179.53
+  },
+  {
+    "file": "05_gold_metal_IMG_5816_Stages.psd",
+    "bytes": 12592421,
+    "read_back_layers": [
+      "0||2048x2048",
+      "1|01_Original_Photo_native_size|1152x1536",
+      "2|02_Crop_before_resize|300x770",
+      "3|03_Lighting_and_color_2048|2048x2048",
+      "4|04_Half_offset_visible_seam|2048x2048",
+      "5|05_Periodic_result_2048|2048x2048",
+      "6|06_Actual_3x3_tiling_check|1536x1536"
+    ],
+    "created_with": "ImageMagick from real saved processing stages; Photoshop not executed",
+    "seconds": 12.9
+  }
+]

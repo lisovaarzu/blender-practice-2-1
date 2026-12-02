@@ -1,0 +1,45 @@
+{
+  "group": "E_Dragon_Replacement",
+  "triangles": 800284,
+  "objects": 4,
+  "uv0": "PainterUV",
+  "uv1": "PhotoUV",
+  "size": 2048,
+  "maps": {
+    "AO": "Baked_PBR/E_Dragon_Replacement/AO.png",
+    "BaseColor": "Baked_PBR/E_Dragon_Replacement/BaseColor.png",
+    "Roughness": "Baked_PBR/E_Dragon_Replacement/Roughness.png",
+    "Metallic": "Baked_PBR/E_Dragon_Replacement/Metallic.png",
+    "Opacity": "Baked_PBR/E_Dragon_Replacement/Opacity.png",
+    "Opacity_RGBA": "Baked_PBR/E_Dragon_Replacement/Opacity_RGBA.png",
+    "Transmission": "Baked_PBR/E_Dragon_Replacement/Transmission.png",
+    "CoatWeight": "Baked_PBR/E_Dragon_Replacement/CoatWeight.png",
+    "SheenWeight": "Baked_PBR/E_Dragon_Replacement/SheenWeight.png",
+    "IOR": "Baked_PBR/E_Dragon_Replacement/IOR.png",
+    "Normal_OpenGL": "Baked_PBR/E_Dragon_Replacement/Normal_OpenGL.png",
+    "Masks_Edge_Dirt_Scratches": "Baked_PBR/E_Dragon_Replacement/Masks_Edge_Dirt_Scratches.png",
+    "Masks_Damage_Curvature_Roughness": "Baked_PBR/E_Dragon_Replacement/Masks_Damage_Curvature_Roughness.png",
+    "WorldNormal_BlenderZup": "Baked_PBR/E_Dragon_Replacement/WorldNormal_BlenderZup.png",
+    "Position_BlenderZup": "Baked_PBR/E_Dragon_Replacement/Position_BlenderZup.png",
+    "MaterialID": "Baked_PBR/E_Dragon_Replacement/MaterialID.png",
+    "Before_BaseColor": "Baked_PBR/E_Dragon_Replacement/Before_BaseColor.png",
+    "Before_Roughness": "Baked_PBR/E_Dragon_Replacement/Before_Roughness.png",
+    "Before_Normal_OpenGL": "Baked_PBR/E_Dragon_Replacement/Before_Normal_OpenGL.png"
+  },
+  "Shader_Based_On_Original_Photos": true,
+  "Substance_Painter_Executed": false,
+  "masks": {
+    "Masks_Edge_Dirt_Scratches.png": [
+      "R EdgeWear",
+      "G Dirt",
+      "B Scratches"
+    ],
+    "Masks_Damage_Curvature_Roughness.png": [
+      "R MaterialDamage",
+      "G signed curvature 0.5 neutral",
+      "B roughness variation 0.5 neutral"
+    ]
+  },
+  "IOR_decode": "multiply pixel value by 3",
+  "bake_complete": true
+}

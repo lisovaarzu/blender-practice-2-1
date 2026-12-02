@@ -1,0 +1,42 @@
+{
+  "group": "07_Porcelain_And_Blossoms",
+  "triangles": 38672,
+  "objects": 272,
+  "uv0": "PainterUV",
+  "uv1": "PhotoUV",
+  "size": 2048,
+  "maps": {
+    "AO": "Baked_PBR/07_Porcelain_And_Blossoms/AO.png",
+    "BaseColor": "Baked_PBR/07_Porcelain_And_Blossoms/BaseColor.png",
+    "Properties_Rough_Metal_Opacity": "Baked_PBR/07_Porcelain_And_Blossoms/Properties_Rough_Metal_Opacity.png",
+    "Roughness": "Baked_PBR/07_Porcelain_And_Blossoms/Roughness.png",
+    "Metallic": "Baked_PBR/07_Porcelain_And_Blossoms/Metallic.png",
+    "Opacity": "Baked_PBR/07_Porcelain_And_Blossoms/Opacity.png",
+    "Opacity_RGBA": "Baked_PBR/07_Porcelain_And_Blossoms/Opacity_RGBA.png",
+    "Properties_Transmission_Coat_Sheen": "Baked_PBR/07_Porcelain_And_Blossoms/Properties_Transmission_Coat_Sheen.png",
+    "Transmission": "Baked_PBR/07_Porcelain_And_Blossoms/Transmission.png",
+    "CoatWeight": "Baked_PBR/07_Porcelain_And_Blossoms/CoatWeight.png",
+    "SheenWeight": "Baked_PBR/07_Porcelain_And_Blossoms/SheenWeight.png",
+    "IOR": "Baked_PBR/07_Porcelain_And_Blossoms/IOR.png",
+    "Normal_OpenGL": "Baked_PBR/07_Porcelain_And_Blossoms/Normal_OpenGL.png",
+    "Masks_Edge_Dirt_Scratches": "Baked_PBR/07_Porcelain_And_Blossoms/Masks_Edge_Dirt_Scratches.png",
+    "Masks_Damage_Curvature_Roughness": "Baked_PBR/07_Porcelain_And_Blossoms/Masks_Damage_Curvature_Roughness.png",
+    "SpecularLevel": "Baked_PBR/07_Porcelain_And_Blossoms/SpecularLevel.png"
+  },
+  "Shader_Based_On_Original_Photos": true,
+  "Substance_Painter_Executed": false,
+  "masks": {
+    "Masks_Edge_Dirt_Scratches.png": [
+      "R EdgeWear",
+      "G Dirt",
+      "B Scratches"
+    ],
+    "Masks_Damage_Curvature_Roughness.png": [
+      "R MaterialDamage",
+      "G signed curvature 0.5 neutral",
+      "B roughness variation 0.5 neutral"
+    ]
+  },
+  "IOR_decode": "multiply pixel value by 3",
+  "bake_complete": true
+}

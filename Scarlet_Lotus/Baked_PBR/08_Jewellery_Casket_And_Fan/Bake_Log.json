@@ -1,0 +1,254 @@
+[
+  {
+    "map": "AO",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 16,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 131.51,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "AO.png"
+  },
+  {
+    "map": "BaseColor",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 30.49,
+    "technical_roundtrip_max_abs_error": null,
+    "file": "BaseColor.png"
+  },
+  {
+    "map": "Roughness",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 34.55,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Roughness.png"
+  },
+  {
+    "map": "Metallic",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 11.0,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Metallic.png"
+  },
+  {
+    "map": "Opacity",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 10.89,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Opacity.png"
+  },
+  {
+    "map": "Transmission",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 12.15,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "Transmission.png"
+  },
+  {
+    "map": "CoatWeight",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 15.65,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "CoatWeight.png"
+  },
+  {
+    "map": "SheenWeight",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 8.27,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "SheenWeight.png"
+  },
+  {
+    "map": "IOR",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 10.88,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "IOR.png"
+  },
+  {
+    "map": "Normal_OpenGL",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 8,
+    "engine": "Cycles CPU",
+    "operation": "Tangent OpenGL Normal bake",
+    "frame": 2,
+    "seconds": 178.4,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Normal_OpenGL.png"
+  },
+  {
+    "map": "Masks_Edge_Dirt_Scratches",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 32.6,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Masks_Edge_Dirt_Scratches.png"
+  },
+  {
+    "map": "Masks_Damage_Curvature_Roughness",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 30.83,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Masks_Damage_Curvature_Roughness.png"
+  },
+  {
+    "map": "WorldNormal_BlenderZup",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 14.6,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "WorldNormal_BlenderZup.png"
+  },
+  {
+    "map": "Position_BlenderZup",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 11.6,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Position_BlenderZup.png"
+  },
+  {
+    "map": "MaterialID",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 13.59,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "MaterialID.png"
+  },
+  {
+    "map": "Before_BaseColor",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 1,
+    "seconds": 13.58,
+    "technical_roundtrip_max_abs_error": null,
+    "file": "Before_BaseColor.png"
+  },
+  {
+    "map": "Before_Roughness",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 1,
+    "seconds": 7.38,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Before_Roughness.png"
+  },
+  {
+    "map": "Before_Normal_OpenGL",
+    "pixels": [
+      2048,
+      2048
+    ],
+    "samples": 8,
+    "engine": "Cycles CPU",
+    "operation": "Tangent OpenGL Normal bake",
+    "frame": 1,
+    "seconds": 17.66,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Before_Normal_OpenGL.png"
+  }
+]

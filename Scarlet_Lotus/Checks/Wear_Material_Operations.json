@@ -1,0 +1,182 @@
+[
+  {
+    "material": "Black lacquer brush shafts",
+    "kind": "wood",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "Rose gold flower interiors",
+    "kind": "metal",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 3.9999998989515007e-05
+  },
+  {
+    "material": "Polished dark stone • IMG_5804",
+    "kind": "stone",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 7.999999979801942e-06
+  },
+  {
+    "material": "Garnet cabochon",
+    "kind": "lacquer",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "Antique gold • IMG_5816",
+    "kind": "metal",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 3.9999998989515007e-05
+  },
+  {
+    "material": "Scarlet floral enamel",
+    "kind": "lacquer",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "Dark recessed carving",
+    "kind": "wood",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "Mahogany • IMG_5805",
+    "kind": "wood",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "Cinnabar red lacquer",
+    "kind": "lacquer",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "07 • fluted carved mouldings • IMG_5832",
+    "kind": "wood",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  },
+  {
+    "material": "Fine embroidery gold",
+    "kind": "metal",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 3.9999998989515007e-05
+  },
+  {
+    "material": "01 • floor • IMG_5802",
+    "kind": "wood",
+    "masks": [
+      "EdgeWear",
+      "Curvature",
+      "Dirt",
+      "Scratches",
+      "RoughnessVariation",
+      "MaterialDamage",
+      "AO"
+    ],
+    "basis": "Actual signed discrete curvature attributes computed from evaluated world-space geometry; 30mm ray-traced AO; texture noise only breaks up geometric masks.",
+    "scratch_depth_m": 9.999999747378752e-05
+  }
+]

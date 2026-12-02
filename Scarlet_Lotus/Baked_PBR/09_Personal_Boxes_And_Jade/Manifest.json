@@ -1,0 +1,41 @@
+{
+  "group": "09_Personal_Boxes_And_Jade",
+  "triangles": 5324,
+  "objects": 8,
+  "uv0": "PainterUV",
+  "uv1": "PhotoUV",
+  "size": 2048,
+  "maps": {
+    "AO": "Baked_PBR/09_Personal_Boxes_And_Jade/AO.png",
+    "BaseColor": "Baked_PBR/09_Personal_Boxes_And_Jade/BaseColor.png",
+    "Properties_Rough_Metal_Opacity": "Baked_PBR/09_Personal_Boxes_And_Jade/Properties_Rough_Metal_Opacity.png",
+    "Roughness": "Baked_PBR/09_Personal_Boxes_And_Jade/Roughness.png",
+    "Metallic": "Baked_PBR/09_Personal_Boxes_And_Jade/Metallic.png",
+    "Opacity": "Baked_PBR/09_Personal_Boxes_And_Jade/Opacity.png",
+    "Opacity_RGBA": "Baked_PBR/09_Personal_Boxes_And_Jade/Opacity_RGBA.png",
+    "Properties_Transmission_Coat_Sheen": "Baked_PBR/09_Personal_Boxes_And_Jade/Properties_Transmission_Coat_Sheen.png",
+    "Transmission": "Baked_PBR/09_Personal_Boxes_And_Jade/Transmission.png",
+    "CoatWeight": "Baked_PBR/09_Personal_Boxes_And_Jade/CoatWeight.png",
+    "SheenWeight": "Baked_PBR/09_Personal_Boxes_And_Jade/SheenWeight.png",
+    "IOR": "Baked_PBR/09_Personal_Boxes_And_Jade/IOR.png",
+    "Normal_OpenGL": "Baked_PBR/09_Personal_Boxes_And_Jade/Normal_OpenGL.png",
+    "Masks_Edge_Dirt_Scratches": "Baked_PBR/09_Personal_Boxes_And_Jade/Masks_Edge_Dirt_Scratches.png",
+    "Masks_Damage_Curvature_Roughness": "Baked_PBR/09_Personal_Boxes_And_Jade/Masks_Damage_Curvature_Roughness.png"
+  },
+  "Shader_Based_On_Original_Photos": true,
+  "Substance_Painter_Executed": false,
+  "masks": {
+    "Masks_Edge_Dirt_Scratches.png": [
+      "R EdgeWear",
+      "G Dirt",
+      "B Scratches"
+    ],
+    "Masks_Damage_Curvature_Roughness.png": [
+      "R MaterialDamage",
+      "G signed curvature 0.5 neutral",
+      "B roughness variation 0.5 neutral"
+    ]
+  },
+  "IOR_decode": "multiply pixel value by 3",
+  "bake_complete": true
+}

@@ -1,0 +1,318 @@
+{
+  "A_Vanity_Rebuilt": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": null,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Fine embroidery gold",
+      "Garnet cabochon",
+      "Mahogany • IMG_5805",
+      "Polished dark stone • IMG_5804",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "B_Mirror_Rebuilt": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Fine embroidery gold",
+      "Polished mirror silver",
+      "Rose gold flower interiors",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "C_Curtains_Rebuilt": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": null,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": null,
+      "IOR": 1.5,
+      "SpecularLevel": null
+    },
+    "source_materials": [
+      "Curtain deep crimson velvet • own photo",
+      "Mahogany • IMG_5805",
+      "Ivory translucent inner curtain • own weave",
+      "03 • textured wallpaper • IMG_5806",
+      "Crimson velvet underlayer",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "D_Gown_Rebuilt": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": null,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": null,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Transparent gold embroidered rose gauze",
+      "Fine embroidery gold",
+      "Garnet cabochon",
+      "Mahogany • IMG_5805",
+      "Burgundy embroidered silk • own fabric",
+      "Crimson velvet underlayer",
+      "Rose gold flower interiors",
+      "Muted rose silk • own fabric",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "E_Dragon_Replacement": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": null,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Dark recessed carving",
+      "Cinnabar red lacquer",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "01_Architecture": {
+    "channels": {
+      "Metallic": 0.0,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "07 • fluted carved mouldings • IMG_5832",
+      "01 • floor • IMG_5802",
+      "06 • embossed screen textile • IMG_5822",
+      "Mahogany • IMG_5805",
+      "Soft exterior window light",
+      "03 • textured wallpaper • IMG_5806"
+    ]
+  },
+  "02_Carved_Cabinet": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": null,
+      "CoatWeight": null,
+      "SheenWeight": null,
+      "IOR": null,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Ruby crystal",
+      "Amber perfume liquid",
+      "Fine embroidery gold",
+      "Underglaze red lotus porcelain",
+      "Warm nacre pearls",
+      "Mahogany • IMG_5805",
+      "Clear crystal perfume glass",
+      "Scarlet floral enamel",
+      "Emerald glossy ceramic",
+      "Antique gold • IMG_5816",
+      "Soft burgundy velvet lining"
+    ]
+  },
+  "03_Three_Fold_Screen": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Embroidered screen insert 0",
+      "Embroidered screen insert 2",
+      "Fine embroidery gold",
+      "Mahogany • IMG_5805",
+      "Embroidered screen insert 1",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "04_Rug_And_Pouf": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": null,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Fine embroidery gold",
+      "Crimson upholstery brocade • photo based",
+      "Crimson velvet underlayer",
+      "Lotus carpet • photo weave + pigment ornament",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "05_Dragon_Pedestal": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": null,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Mahogany • IMG_5805",
+      "Polished dark stone • IMG_5804",
+      "Fine embroidery gold",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "06_Vanity_Cosmetics": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": null,
+      "CoatWeight": null,
+      "SheenWeight": 0.0,
+      "IOR": null,
+      "SpecularLevel": null
+    },
+    "source_materials": [
+      "Polished mirror silver",
+      "Emerald glossy ceramic",
+      "Cinnabar red lacquer",
+      "Natural brown brush fibres",
+      "Pigment 3",
+      "Pigment 0",
+      "Amber perfume liquid",
+      "Ruby crystal",
+      "Black lacquer brush shafts",
+      "Clear crystal perfume glass",
+      "Pigment 5",
+      "Pigment 2",
+      "Scarlet floral enamel",
+      "Underglaze red lotus porcelain",
+      "Fine embroidery gold",
+      "Pigment 4",
+      "Warm nacre pearls",
+      "Mahogany • IMG_5805",
+      "Pigment 1",
+      "Antique gold • IMG_5816"
+    ]
+  },
+  "07_Porcelain_And_Blossoms": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": null,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": null
+    },
+    "source_materials": [
+      "Living plum twig bark",
+      "Fine embroidery gold",
+      "Living plum petals • matte rose",
+      "Antique gold • IMG_5816",
+      "Mahogany • IMG_5805",
+      "Living plum petals • matte crimson",
+      "Underglaze red lotus porcelain"
+    ]
+  },
+  "08_Jewellery_Casket_And_Fan": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": null,
+      "CoatWeight": null,
+      "SheenWeight": null,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Ruby crystal",
+      "Fine embroidery gold",
+      "Warm nacre pearls",
+      "Antique gold • IMG_5816",
+      "Mahogany • IMG_5805",
+      "Painted ivory silk fan",
+      "Emerald glossy ceramic",
+      "Crimson velvet underlayer",
+      "Scarlet floral enamel",
+      "Soft burgundy velvet lining"
+    ]
+  },
+  "09_Personal_Boxes_And_Jade": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": null,
+      "SheenWeight": 0.0,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Scarlet floral enamel",
+      "Emerald glossy ceramic",
+      "Antique gold • IMG_5816",
+      "Underglaze red lotus porcelain"
+    ]
+  },
+  "10_Lotus_Wall_Scroll": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": null,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Crimson velvet underlayer",
+      "Lotus ink scroll on rice paper",
+      "Antique gold • IMG_5816",
+      "Mahogany • IMG_5805"
+    ]
+  },
+  "11_Chinese_Lanterns": {
+    "channels": {
+      "Metallic": null,
+      "Opacity": 1.0,
+      "Transmission": 0.0,
+      "CoatWeight": 0.0,
+      "SheenWeight": null,
+      "IOR": 1.5,
+      "SpecularLevel": 0.5
+    },
+    "source_materials": [
+      "Crimson velvet underlayer",
+      "Glowing painted lantern silk",
+      "Antique gold • IMG_5816",
+      "Mahogany • IMG_5805"
+    ]
+  }
+}

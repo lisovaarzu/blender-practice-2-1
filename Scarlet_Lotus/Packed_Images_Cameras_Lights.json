@@ -1,0 +1,2261 @@
+{
+  "packed_images": [
+    {
+      "image": "BaseColor.png",
+      "filepath": "//Textures/02_wood_IMG_5805/BaseColor.png",
+      "packed_bytes": 1743706,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.001",
+      "filepath": "//Textures/04_dark_marble_IMG_5804/BaseColor.png",
+      "packed_bytes": 1621357,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.002",
+      "filepath": "//Textures/05_gold_metal_IMG_5816/BaseColor.png",
+      "packed_bytes": 1306650,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.003",
+      "filepath": "//Textures/08_red_fabric_IMG_5760/BaseColor.png",
+      "packed_bytes": 4389292,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.004",
+      "filepath": "//Textures/01_floor_IMG_5802/BaseColor.png",
+      "packed_bytes": 2654034,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.005",
+      "filepath": "//Textures/03_plaster_IMG_5806/BaseColor.png",
+      "packed_bytes": 4024064,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.006",
+      "filepath": "//Textures/06_relief_fabric_IMG_5822/BaseColor.png",
+      "packed_bytes": 2551077,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.007",
+      "filepath": "//Textures/07_ribbed_surface_IMG_5832/BaseColor.png",
+      "packed_bytes": 2310107,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.008",
+      "filepath": "//Baked_PBR/01_Architecture/BaseColor.png",
+      "packed_bytes": 13874252,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.009",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/BaseColor.png",
+      "packed_bytes": 3983896,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.010",
+      "filepath": "//Baked_PBR/03_Three_Fold_Screen/BaseColor.png",
+      "packed_bytes": 4702932,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.011",
+      "filepath": "//Baked_PBR/04_Rug_And_Pouf/BaseColor.png",
+      "packed_bytes": 4997392,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.012",
+      "filepath": "//Baked_PBR/05_Dragon_Pedestal/BaseColor.png",
+      "packed_bytes": 4304340,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.013",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/BaseColor.png",
+      "packed_bytes": 2119027,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.014",
+      "filepath": "//Baked_PBR/07_Porcelain_And_Blossoms/BaseColor.png",
+      "packed_bytes": 1170714,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.015",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/BaseColor.png",
+      "packed_bytes": 4244064,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.016",
+      "filepath": "//Baked_PBR/09_Personal_Boxes_And_Jade/BaseColor.png",
+      "packed_bytes": 1123930,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.017",
+      "filepath": "//Baked_PBR/10_Lotus_Wall_Scroll/BaseColor.png",
+      "packed_bytes": 1390538,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.018",
+      "filepath": "//Baked_PBR/11_Chinese_Lanterns/BaseColor.png",
+      "packed_bytes": 4972660,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.019",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/BaseColor.png",
+      "packed_bytes": 3298970,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.020",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/BaseColor.png",
+      "packed_bytes": 3949361,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.021",
+      "filepath": "//Baked_PBR/C_Curtains_Rebuilt/BaseColor.png",
+      "packed_bytes": 5704903,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.022",
+      "filepath": "//Baked_PBR/D_Gown_Rebuilt/BaseColor.png",
+      "packed_bytes": 19850446,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "BaseColor.png.023",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/BaseColor.png",
+      "packed_bytes": 761260,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/Before_BaseColor.png",
+      "packed_bytes": 3190294,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png.001",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/Before_BaseColor.png",
+      "packed_bytes": 3599158,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png.002",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/Before_BaseColor.png",
+      "packed_bytes": 319565,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_BaseColor.png.003",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Before_BaseColor.png",
+      "packed_bytes": 4024504,
+      "color_space": "sRGB"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/Before_Normal_OpenGL.png",
+      "packed_bytes": 6918087,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png.001",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/Before_Normal_OpenGL.png",
+      "packed_bytes": 9998337,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png.002",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/Before_Normal_OpenGL.png",
+      "packed_bytes": 4419645,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Normal_OpenGL.png.003",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Before_Normal_OpenGL.png",
+      "packed_bytes": 10570026,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/Before_Roughness.png",
+      "packed_bytes": 7196732,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png.001",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/Before_Roughness.png",
+      "packed_bytes": 5649046,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png.002",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/Before_Roughness.png",
+      "packed_bytes": 391110,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Before_Roughness.png.003",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Before_Roughness.png",
+      "packed_bytes": 7108389,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/CoatWeight.png",
+      "packed_bytes": 29528,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.001",
+      "filepath": "//Baked_PBR/05_Dragon_Pedestal/CoatWeight.png",
+      "packed_bytes": 11702,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.002",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/CoatWeight.png",
+      "packed_bytes": 86628,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.003",
+      "filepath": "//Baked_PBR/07_Porcelain_And_Blossoms/CoatWeight.png",
+      "packed_bytes": 18739,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.004",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/CoatWeight.png",
+      "packed_bytes": 167274,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.005",
+      "filepath": "//Baked_PBR/09_Personal_Boxes_And_Jade/CoatWeight.png",
+      "packed_bytes": 25186,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.006",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/CoatWeight.png",
+      "packed_bytes": 120363,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "CoatWeight.png.007",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/CoatWeight.png",
+      "packed_bytes": 352656,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Emission_Half.png",
+      "filepath": "//Baked_PBR/01_Architecture/Emission_Half.png",
+      "packed_bytes": 453302,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Emission_Half.png.001",
+      "filepath": "//Baked_PBR/11_Chinese_Lanterns/Emission_Half.png",
+      "packed_bytes": 117341,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "IOR.png",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/IOR.png",
+      "packed_bytes": 115178,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "IOR.png.001",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/IOR.png",
+      "packed_bytes": 349066,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/Metallic.png",
+      "packed_bytes": 145191,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.001",
+      "filepath": "//Baked_PBR/03_Three_Fold_Screen/Metallic.png",
+      "packed_bytes": 32345,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.002",
+      "filepath": "//Baked_PBR/04_Rug_And_Pouf/Metallic.png",
+      "packed_bytes": 31525,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.003",
+      "filepath": "//Baked_PBR/05_Dragon_Pedestal/Metallic.png",
+      "packed_bytes": 24673,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.004",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/Metallic.png",
+      "packed_bytes": 133598,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.005",
+      "filepath": "//Baked_PBR/07_Porcelain_And_Blossoms/Metallic.png",
+      "packed_bytes": 45551,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.006",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Metallic.png",
+      "packed_bytes": 222791,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.007",
+      "filepath": "//Baked_PBR/09_Personal_Boxes_And_Jade/Metallic.png",
+      "packed_bytes": 25715,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.008",
+      "filepath": "//Baked_PBR/10_Lotus_Wall_Scroll/Metallic.png",
+      "packed_bytes": 10222,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.009",
+      "filepath": "//Baked_PBR/11_Chinese_Lanterns/Metallic.png",
+      "packed_bytes": 15620,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.010",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/Metallic.png",
+      "packed_bytes": 196152,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.011",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/Metallic.png",
+      "packed_bytes": 1230710,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.012",
+      "filepath": "//Baked_PBR/C_Curtains_Rebuilt/Metallic.png",
+      "packed_bytes": 11270,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.013",
+      "filepath": "//Baked_PBR/D_Gown_Rebuilt/Metallic.png",
+      "packed_bytes": 2759369,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Metallic.png.014",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/Metallic.png",
+      "packed_bytes": 345408,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png",
+      "filepath": "//Textures/02_wood_IMG_5805/Normal.png",
+      "packed_bytes": 1370980,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.001",
+      "filepath": "//Textures/04_dark_marble_IMG_5804/Normal.png",
+      "packed_bytes": 17352,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.002",
+      "filepath": "//Textures/05_gold_metal_IMG_5816/Normal.png",
+      "packed_bytes": 531646,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.003",
+      "filepath": "//Textures/08_red_fabric_IMG_5760/Normal.png",
+      "packed_bytes": 3799208,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.004",
+      "filepath": "//Textures/01_floor_IMG_5802/Normal.png",
+      "packed_bytes": 2501331,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.005",
+      "filepath": "//Textures/03_plaster_IMG_5806/Normal.png",
+      "packed_bytes": 4906941,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.006",
+      "filepath": "//Textures/06_relief_fabric_IMG_5822/Normal.png",
+      "packed_bytes": 3019536,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal.png.007",
+      "filepath": "//Textures/07_ribbed_surface_IMG_5832/Normal.png",
+      "packed_bytes": 2522679,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png",
+      "filepath": "//Baked_PBR/01_Architecture/Normal_OpenGL.png",
+      "packed_bytes": 49595807,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.001",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/Normal_OpenGL.png",
+      "packed_bytes": 12120954,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.002",
+      "filepath": "//Baked_PBR/03_Three_Fold_Screen/Normal_OpenGL.png",
+      "packed_bytes": 14155167,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.003",
+      "filepath": "//Baked_PBR/04_Rug_And_Pouf/Normal_OpenGL.png",
+      "packed_bytes": 12015869,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.004",
+      "filepath": "//Baked_PBR/05_Dragon_Pedestal/Normal_OpenGL.png",
+      "packed_bytes": 10897681,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.005",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/Normal_OpenGL.png",
+      "packed_bytes": 11239773,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.006",
+      "filepath": "//Baked_PBR/07_Porcelain_And_Blossoms/Normal_OpenGL.png",
+      "packed_bytes": 11139497,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.007",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Normal_OpenGL.png",
+      "packed_bytes": 10989968,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.008",
+      "filepath": "//Baked_PBR/09_Personal_Boxes_And_Jade/Normal_OpenGL.png",
+      "packed_bytes": 7911778,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.009",
+      "filepath": "//Baked_PBR/10_Lotus_Wall_Scroll/Normal_OpenGL.png",
+      "packed_bytes": 3384343,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.010",
+      "filepath": "//Baked_PBR/11_Chinese_Lanterns/Normal_OpenGL.png",
+      "packed_bytes": 12224565,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.011",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/Normal_OpenGL.png",
+      "packed_bytes": 7113722,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.012",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/Normal_OpenGL.png",
+      "packed_bytes": 10081697,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.013",
+      "filepath": "//Baked_PBR/C_Curtains_Rebuilt/Normal_OpenGL.png",
+      "packed_bytes": 14676591,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.014",
+      "filepath": "//Baked_PBR/D_Gown_Rebuilt/Normal_OpenGL.png",
+      "packed_bytes": 45613595,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Normal_OpenGL.png.015",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/Normal_OpenGL.png",
+      "packed_bytes": 4518227,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Opacity_RGBA.png",
+      "filepath": "//Baked_PBR/C_Curtains_Rebuilt/Opacity_RGBA.png",
+      "packed_bytes": 98306,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Opacity_RGBA.png.001",
+      "filepath": "//Baked_PBR/D_Gown_Rebuilt/Opacity_RGBA.png",
+      "packed_bytes": 1413795,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png",
+      "filepath": "//Textures/02_wood_IMG_5805/Roughness.png",
+      "packed_bytes": 810282,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.001",
+      "filepath": "//Textures/04_dark_marble_IMG_5804/Roughness.png",
+      "packed_bytes": 729206,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.002",
+      "filepath": "//Textures/05_gold_metal_IMG_5816/Roughness.png",
+      "packed_bytes": 587077,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.003",
+      "filepath": "//Textures/08_red_fabric_IMG_5760/Roughness.png",
+      "packed_bytes": 1885167,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.004",
+      "filepath": "//Textures/01_floor_IMG_5802/Roughness.png",
+      "packed_bytes": 1233025,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.005",
+      "filepath": "//Textures/03_plaster_IMG_5806/Roughness.png",
+      "packed_bytes": 1881702,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.006",
+      "filepath": "//Textures/06_relief_fabric_IMG_5822/Roughness.png",
+      "packed_bytes": 1070820,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.007",
+      "filepath": "//Textures/07_ribbed_surface_IMG_5832/Roughness.png",
+      "packed_bytes": 951409,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.008",
+      "filepath": "//Baked_PBR/01_Architecture/Roughness.png",
+      "packed_bytes": 21908450,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.009",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/Roughness.png",
+      "packed_bytes": 6000163,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.010",
+      "filepath": "//Baked_PBR/03_Three_Fold_Screen/Roughness.png",
+      "packed_bytes": 6110190,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.011",
+      "filepath": "//Baked_PBR/04_Rug_And_Pouf/Roughness.png",
+      "packed_bytes": 5412909,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.012",
+      "filepath": "//Baked_PBR/05_Dragon_Pedestal/Roughness.png",
+      "packed_bytes": 6178461,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.013",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/Roughness.png",
+      "packed_bytes": 2433444,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.014",
+      "filepath": "//Baked_PBR/07_Porcelain_And_Blossoms/Roughness.png",
+      "packed_bytes": 966248,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.015",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Roughness.png",
+      "packed_bytes": 8750877,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.016",
+      "filepath": "//Baked_PBR/09_Personal_Boxes_And_Jade/Roughness.png",
+      "packed_bytes": 2089993,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.017",
+      "filepath": "//Baked_PBR/10_Lotus_Wall_Scroll/Roughness.png",
+      "packed_bytes": 1163228,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.018",
+      "filepath": "//Baked_PBR/11_Chinese_Lanterns/Roughness.png",
+      "packed_bytes": 5912312,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.019",
+      "filepath": "//Baked_PBR/A_Vanity_Rebuilt/Roughness.png",
+      "packed_bytes": 8015955,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.020",
+      "filepath": "//Baked_PBR/B_Mirror_Rebuilt/Roughness.png",
+      "packed_bytes": 6646749,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.021",
+      "filepath": "//Baked_PBR/C_Curtains_Rebuilt/Roughness.png",
+      "packed_bytes": 6323571,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.022",
+      "filepath": "//Baked_PBR/D_Gown_Rebuilt/Roughness.png",
+      "packed_bytes": 19486900,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Roughness.png.023",
+      "filepath": "//Baked_PBR/E_Dragon_Replacement/Roughness.png",
+      "packed_bytes": 2875795,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenTint.png",
+      "filepath": "//Baked_PBR/04_Rug_And_Pouf/SheenTint.png",
+      "packed_bytes": 174661,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/SheenWeight.png",
+      "packed_bytes": 11569,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.001",
+      "filepath": "//Baked_PBR/04_Rug_And_Pouf/SheenWeight.png",
+      "packed_bytes": 39510,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.002",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/SheenWeight.png",
+      "packed_bytes": 158119,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.003",
+      "filepath": "//Baked_PBR/10_Lotus_Wall_Scroll/SheenWeight.png",
+      "packed_bytes": 12265,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.004",
+      "filepath": "//Baked_PBR/11_Chinese_Lanterns/SheenWeight.png",
+      "packed_bytes": 13640,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.005",
+      "filepath": "//Baked_PBR/C_Curtains_Rebuilt/SheenWeight.png",
+      "packed_bytes": 68560,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SheenWeight.png.006",
+      "filepath": "//Baked_PBR/D_Gown_Rebuilt/SheenWeight.png",
+      "packed_bytes": 2660800,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SpecularLevel.png",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/SpecularLevel.png",
+      "packed_bytes": 393892,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "SpecularLevel.png.001",
+      "filepath": "//Baked_PBR/07_Porcelain_And_Blossoms/SpecularLevel.png",
+      "packed_bytes": 758176,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Transmission.png",
+      "filepath": "//Baked_PBR/02_Carved_Cabinet/Transmission.png",
+      "packed_bytes": 16808,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Transmission.png.001",
+      "filepath": "//Baked_PBR/06_Vanity_Cosmetics/Transmission.png",
+      "packed_bytes": 29796,
+      "color_space": "Non-Color"
+    },
+    {
+      "image": "Transmission.png.002",
+      "filepath": "//Baked_PBR/08_Jewellery_Casket_And_Fan/Transmission.png",
+      "packed_bytes": 116436,
+      "color_space": "Non-Color"
+    }
+  ],
+  "cameras": [
+    {
+      "name": "01_Общий_главный",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.8617939949035645,
+          -0.1613229364156723,
+          0.4809221029281616,
+          9.199999809265137
+        ],
+        [
+          0.5072584748268127,
+          0.2740754783153534,
+          -0.8170504570007324,
+          -15.5
+        ],
+        [
+          2.7980284755813045e-08,
+          0.9480809569358826,
+          0.3180290162563324,
+          8.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 52.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "02_Общий_обратная_сторона",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.8909517526626587,
+          0.17158427834510803,
+          -0.4204328656196594,
+          -8.0
+        ],
+        [
+          -0.4540979862213135,
+          0.3366527259349823,
+          -0.8248999714851379,
+          -15.0
+        ],
+        [
+          6.511967853839451e-09,
+          0.9258638024330139,
+          0.37785741686820984,
+          8.899999618530273
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 52.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "03_Общий_сверху",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.7838884592056274,
+          -0.4193503260612488,
+          0.4578910171985626,
+          8.0
+        ],
+        [
+          0.6209016442298889,
+          0.5294298529624939,
+          -0.5780875086784363,
+          -10.0
+        ],
+        [
+          3.543910054304433e-08,
+          0.7374614477157593,
+          0.6753892302513123,
+          13.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 48.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "04_Столик_и_косметика",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.9036639332771301,
+          -0.12283134460449219,
+          0.41024860739707947,
+          2.0
+        ],
+        [
+          0.4282422959804535,
+          0.259194940328598,
+          -0.8656942248344421,
+          -3.299999952316284
+        ],
+        [
+          2.530810228051905e-08,
+          0.9579824805259705,
+          0.2868266999721527,
+          3.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 55.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "05_Украшения_и_шкатулка",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.8378255367279053,
+          -0.25453460216522217,
+          0.4829704761505127,
+          4.199999809265137
+        ],
+        [
+          0.5459380745887756,
+          0.3906223773956299,
+          -0.7411921620368958,
+          -3.5
+        ],
+        [
+          -1.949965522385355e-08,
+          0.8846616744995117,
+          0.4662335515022278,
+          2.5999999046325684
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 66.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "06_Ткани_шторы_пуфик",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.839570164680481,
+          -0.16217096149921417,
+          0.5184809565544128,
+          3.0
+        ],
+        [
+          0.5432512760162354,
+          0.25062790513038635,
+          -0.8012887835502625,
+          -5.0
+        ],
+        [
+          -3.367774326079598e-08,
+          0.9544035792350769,
+          0.2985192835330963,
+          2.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 70.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "07_Дерево_резьба_края",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.9547002911567688,
+          -0.029371602460741997,
+          0.2961158752441406,
+          1.0
+        ],
+        [
+          0.2975689768791199,
+          0.09423388540744781,
+          -0.9500382542610168,
+          -2.5
+        ],
+        [
+          -3.5669902587187607e-09,
+          0.9951167106628418,
+          0.09870519489049911,
+          1.399999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 65.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "08_Камень_столешница",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.95828777551651,
+          -0.14494317770004272,
+          0.24632509052753448,
+          0.5
+        ],
+        [
+          0.2858051359653473,
+          0.4859858751296997,
+          -0.8259135484695435,
+          -1.2000000476837158
+        ],
+        [
+          1.8426753456424194e-08,
+          0.8618637919425964,
+          0.5071398019790649,
+          3.200000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 62.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "09_Рельеф_стены",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.9850893020629883,
+          -0.03280509263277054,
+          0.1688872128725052,
+          -1.5
+        ],
+        [
+          0.1720437854528427,
+          0.1878356635570526,
+          -0.9670153856277466,
+          -1.0
+        ],
+        [
+          -1.2777120694806854e-08,
+          0.9816524982452393,
+          0.19067880511283875,
+          3.4000000953674316
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 74.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "09b_Стена_боковой_свет",
+      "scenes": [
+        "09_Стена_боковое_освещение"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 95.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "10_Платье_слои_и_накидка",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "matrix_world": [
+        [
+          0.8985674977302551,
+          -0.08400657773017883,
+          0.4307195544242859,
+          0.20000000298023224
+        ],
+        [
+          0.4388353228569031,
+          0.1720135658979416,
+          -0.8819494843482971,
+          -6.800000190734863
+        ],
+        [
+          -5.0632550596674264e-08,
+          0.9815061092376709,
+          0.19143085181713104,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 61.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "11_Восемь_фотоматериалов",
+      "scenes": [
+        "11_Восемь_фотоматериалов"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 50.0,
+      "type": "ORTHO",
+      "ortho_scale": 10.399999618530273
+    },
+    {
+      "name": "12_Столик_эффекты_крупно",
+      "scenes": [
+        "12_Материал_Столик"
+      ],
+      "matrix_world": [
+        [
+          0.9356366395950317,
+          0.11748072504997253,
+          -0.33283984661102295,
+          -2.0
+        ],
+        [
+          -0.35296469926834106,
+          0.3114170730113983,
+          -0.8822898268699646,
+          -0.550000011920929
+        ],
+        [
+          -4.182201251978768e-08,
+          0.9429833889007568,
+          0.3328397870063782,
+          1.649999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 82.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "13_Металл_эффекты_крупно",
+      "scenes": [
+        "13_Материал_Металл"
+      ],
+      "matrix_world": [
+        [
+          0.9945054650306702,
+          0.00547192944213748,
+          -0.10454166680574417,
+          -1.399999976158142
+        ],
+        [
+          -0.10468477755784988,
+          0.0519832968711853,
+          -0.9931459426879883,
+          0.44999998807907104
+        ],
+        [
+          -4.242058704306828e-09,
+          0.9986329674720764,
+          0.052270498126745224,
+          3.049999952316284
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 95.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "14_Дракон_эффекты_крупно",
+      "scenes": [
+        "14_Материал_Дракон"
+      ],
+      "matrix_world": [
+        [
+          0.8569017052650452,
+          -0.16362221539020538,
+          0.488822340965271,
+          2.25
+        ],
+        [
+          0.5154798626899719,
+          0.27199527621269226,
+          -0.8125878572463989,
+          -0.20000000298023224
+        ],
+        [
+          6.009823039221374e-08,
+          0.9482859969139099,
+          0.317417174577713,
+          1.9500000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 85.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    {
+      "name": "15_Шкатулка_эффекты_крупно",
+      "scenes": [
+        "15_Материал_Шкатулка"
+      ],
+      "matrix_world": [
+        [
+          0.9642730951309204,
+          -0.08387452363967896,
+          0.25128164887428284,
+          2.6500000953674316
+        ],
+        [
+          0.26491019129753113,
+          0.3053032159805298,
+          -0.9146652817726135,
+          -2.4000000953674316
+        ],
+        [
+          1.3394025444313229e-08,
+          0.9485541582107544,
+          0.31661489605903625,
+          1.2799999713897705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens": 75.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    }
+  ],
+  "lights": [
+    {
+      "name": "Actual grazing wallpaper light",
+      "scenes": [
+        "09_Стена_боковое_освещение"
+      ],
+      "type": "AREA",
+      "power": 150.0,
+      "color": [
+        1.0,
+        0.8799999952316284,
+        0.7200000286102295
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Actual lantern warm practical",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "type": "POINT",
+      "power": 18.0,
+      "color": [
+        1.0,
+        0.3199999928474426,
+        0.054999999701976776
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.0299999713897705
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0299999713897705
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.8500000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Actual lantern warm practical.001",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "type": "POINT",
+      "power": 18.0,
+      "color": [
+        1.0,
+        0.3199999928474426,
+        0.054999999701976776
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -3.390000104904175
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.7799999713897705
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3949999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Area",
+      "scenes": [
+        "11_Восемь_фотоматериалов"
+      ],
+      "type": "AREA",
+      "power": 1100.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Area.001",
+      "scenes": [
+        "11_Восемь_фотоматериалов"
+      ],
+      "type": "AREA",
+      "power": 1300.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Left cloth rim",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "type": "AREA",
+      "power": 650.0,
+      "color": [
+        1.0,
+        0.6800000071525574,
+        0.46000000834465027
+      ],
+      "matrix_world": [
+        [
+          -0.884918212890625,
+          0.4054950773715973,
+          -0.22911453247070312,
+          -3.0
+        ],
+        [
+          -0.4657464027404785,
+          -0.7704407572746277,
+          0.4353174865245819,
+          1.5
+        ],
+        [
+          -7.245962763136049e-08,
+          0.49192968010902405,
+          0.8706349730491638,
+          5.199999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Mirror and gold overhead strip",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "type": "AREA",
+      "power": 300.0,
+      "color": [
+        1.0,
+        0.8999999761581421,
+        0.7200000286102295
+      ],
+      "matrix_world": [
+        [
+          0.6000000834465027,
+          -0.7897928953170776,
+          0.12738579511642456,
+          0.10000000149011612
+        ],
+        [
+          0.7999999523162842,
+          0.5923447012901306,
+          -0.09553955495357513,
+          1.399999976158142
+        ],
+        [
+          1.599362065007881e-07,
+          0.15923236310482025,
+          0.9872411489486694,
+          4.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Neutral front fill",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "type": "AREA",
+      "power": 1100.0,
+      "color": [
+        0.8799999952316284,
+        0.9200000166893005,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.9883716702461243,
+          0.07607471197843552,
+          -0.13165876269340515,
+          -1.0
+        ],
+        [
+          -0.1520572006702423,
+          0.4944855868816376,
+          -0.8557818531990051,
+          -5.5
+        ],
+        [
+          -2.181669955803045e-09,
+          0.8658502697944641,
+          0.5003032684326172,
+          5.599999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Soft warm main window bounce",
+      "scenes": [
+        "Будуар — итоговая сцена"
+      ],
+      "type": "AREA",
+      "power": 1250.0,
+      "color": [
+        1.0,
+        0.8399999737739563,
+        0.699999988079071
+      ],
+      "matrix_world": [
+        [
+          0.5105387568473816,
+          -0.694586992263794,
+          0.5068521499633789,
+          3.0
+        ],
+        [
+          0.8598547577857971,
+          0.4124109745025635,
+          -0.3009435534477234,
+          -1.0
+        ],
+        [
+          7.276117486298972e-08,
+          0.5894625782966614,
+          0.8077957034111023,
+          6.599999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Wall gentle fill",
+      "scenes": [
+        "09_Стена_боковое_освещение"
+      ],
+      "type": "AREA",
+      "power": 18.0,
+      "color": [
+        1.0,
+        0.8799999952316284,
+        0.7200000286102295
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Дракон — Боковой блик",
+      "scenes": [
+        "14_Материал_Дракон"
+      ],
+      "type": "AREA",
+      "power": 300.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          -0.9397934079170227,
+          -0.2694242596626282,
+          0.2102353274822235,
+          1.8799999952316284
+        ],
+        [
+          0.3417430818080902,
+          -0.7409167289733887,
+          0.5781471133232117,
+          2.180000066757202
+        ],
+        [
+          6.527275164813773e-09,
+          0.6151853203773499,
+          0.7883825302124023,
+          2.950000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Дракон — Заполнение",
+      "scenes": [
+        "14_Материал_Дракон"
+      ],
+      "type": "AREA",
+      "power": 150.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6139406561851501,
+          -0.26130911707878113,
+          0.7448452115058899,
+          3.2799999713897705
+        ],
+        [
+          0.7893521785736084,
+          0.20324043929576874,
+          -0.5793241262435913,
+          -0.31999993324279785
+        ],
+        [
+          9.535742861999097e-09,
+          0.9436158537864685,
+          0.33104249835014343,
+          2.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Дракон — Мягкий ключ",
+      "scenes": [
+        "14_Материал_Дракон"
+      ],
+      "type": "AREA",
+      "power": 500.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6839410066604614,
+          0.49157461524009705,
+          -0.5390538573265076,
+          -0.12000000476837158
+        ],
+        [
+          -0.729537308216095,
+          0.46085110306739807,
+          -0.5053628087043762,
+          -0.41999995708465576
+        ],
+        [
+          3.5488856298115934e-08,
+          0.7388982772827148,
+          0.673816978931427,
+          3.450000047683716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Металл — Боковой блик",
+      "scenes": [
+        "13_Материал_Металл"
+      ],
+      "type": "AREA",
+      "power": 300.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          -0.9397934079170227,
+          -0.2694242596626282,
+          0.21023531258106232,
+          -0.8000000715255737
+        ],
+        [
+          0.3417430818080902,
+          -0.7409167289733887,
+          0.5781471133232117,
+          3.4499998092651367
+        ],
+        [
+          -7.349804764800183e-09,
+          0.6151853203773499,
+          0.7883825302124023,
+          4.449999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Металл — Заполнение",
+      "scenes": [
+        "13_Материал_Металл"
+      ],
+      "type": "AREA",
+      "power": 150.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6139406561851501,
+          -0.26130911707878113,
+          0.7448452115058899,
+          0.5999999046325684
+        ],
+        [
+          0.7893521785736084,
+          0.20324043929576874,
+          -0.5793241262435913,
+          0.9499999284744263
+        ],
+        [
+          9.535742861999097e-09,
+          0.9436158537864685,
+          0.33104249835014343,
+          3.75
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Металл — Мягкий ключ",
+      "scenes": [
+        "13_Материал_Металл"
+      ],
+      "type": "AREA",
+      "power": 500.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.683941125869751,
+          0.49157458543777466,
+          -0.5390537977218628,
+          -2.8000001907348633
+        ],
+        [
+          -0.7295372486114502,
+          0.46085116267204285,
+          -0.505362868309021,
+          0.8499999046325684
+        ],
+        [
+          1.08826547773333e-08,
+          0.7388982772827148,
+          0.673816978931427,
+          4.949999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Столик — Боковой блик",
+      "scenes": [
+        "12_Материал_Столик"
+      ],
+      "type": "AREA",
+      "power": 300.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          -0.9397934079170227,
+          -0.2694242596626282,
+          0.2102353274822235,
+          -0.9700000286102295
+        ],
+        [
+          0.3417430818080902,
+          -0.7409167289733887,
+          0.5781471133232117,
+          2.2200000286102295
+        ],
+        [
+          6.527275164813773e-09,
+          0.6151853203773499,
+          0.7883825302124023,
+          2.5199999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Столик — Заполнение",
+      "scenes": [
+        "12_Материал_Столик"
+      ],
+      "type": "AREA",
+      "power": 150.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6139406561851501,
+          -0.26130911707878113,
+          0.7448452115058899,
+          0.4299999475479126
+        ],
+        [
+          0.7893521785736084,
+          0.20324043929576874,
+          -0.5793241262435913,
+          -0.2799999713897705
+        ],
+        [
+          9.535742861999097e-09,
+          0.9436158537864685,
+          0.33104249835014343,
+          1.8199999332427979
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Столик — Мягкий ключ",
+      "scenes": [
+        "12_Материал_Столик"
+      ],
+      "type": "AREA",
+      "power": 500.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6839410066604614,
+          0.49157461524009705,
+          -0.5390538573265076,
+          -2.9700000286102295
+        ],
+        [
+          -0.729537308216095,
+          0.46085110306739807,
+          -0.5053628087043762,
+          -0.3799999952316284
+        ],
+        [
+          3.5488856298115934e-08,
+          0.7388982772827148,
+          0.673816978931427,
+          3.0199999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Шкатулка — Боковой блик",
+      "scenes": [
+        "15_Материал_Шкатулка"
+      ],
+      "type": "AREA",
+      "power": 300.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          -0.9397934079170227,
+          -0.2694242596626282,
+          0.2102353274822235,
+          2.5500001907348633
+        ],
+        [
+          0.3417430818080902,
+          -0.7409167289733887,
+          0.5781470537185669,
+          0.5200000405311584
+        ],
+        [
+          2.9762189157622743e-08,
+          0.6151852607727051,
+          0.7883825898170471,
+          2.1500000953674316
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Шкатулка — Заполнение",
+      "scenes": [
+        "15_Материал_Шкатулка"
+      ],
+      "type": "AREA",
+      "power": 150.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6139406561851501,
+          -0.26130911707878113,
+          0.7448452115058899,
+          3.950000047683716
+        ],
+        [
+          0.7893521785736084,
+          0.20324043929576874,
+          -0.5793241262435913,
+          -1.9800000190734863
+        ],
+        [
+          9.535742861999097e-09,
+          0.9436158537864685,
+          0.33104249835014343,
+          1.4500000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Шкатулка — Мягкий ключ",
+      "scenes": [
+        "15_Материал_Шкатулка"
+      ],
+      "type": "AREA",
+      "power": 500.0,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matrix_world": [
+        [
+          0.6839410066604614,
+          0.49157461524009705,
+          -0.5390538573265076,
+          0.5500000715255737
+        ],
+        [
+          -0.729537308216095,
+          0.46085110306739807,
+          -0.5053628087043762,
+          -2.0799999237060547
+        ],
+        [
+          3.5488856298115934e-08,
+          0.7388982772827148,
+          0.673816978931427,
+          2.6500000953674316
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "09_Стена_боковое_освещение",
+      "active_camera": "09b_Стена_боковой_свет",
+      "resolution": [
+        1400,
+        1050
+      ],
+      "engine": "CYCLES",
+      "samples": 32,
+      "exposure": -0.15000000596046448
+    },
+    {
+      "scene": "11_Восемь_фотоматериалов",
+      "active_camera": "11_Восемь_фотоматериалов",
+      "resolution": [
+        1800,
+        1400
+      ],
+      "engine": "CYCLES",
+      "samples": 32,
+      "exposure": 0.0
+    },
+    {
+      "scene": "12_Материал_Столик",
+      "active_camera": "12_Столик_эффекты_крупно",
+      "resolution": [
+        1100,
+        1000
+      ],
+      "engine": "CYCLES",
+      "samples": 48,
+      "exposure": 0.0
+    },
+    {
+      "scene": "13_Материал_Металл",
+      "active_camera": "13_Металл_эффекты_крупно",
+      "resolution": [
+        1100,
+        1000
+      ],
+      "engine": "CYCLES",
+      "samples": 48,
+      "exposure": 0.0
+    },
+    {
+      "scene": "14_Материал_Дракон",
+      "active_camera": "14_Дракон_эффекты_крупно",
+      "resolution": [
+        1100,
+        1000
+      ],
+      "engine": "CYCLES",
+      "samples": 48,
+      "exposure": 0.0
+    },
+    {
+      "scene": "15_Материал_Шкатулка",
+      "active_camera": "15_Шкатулка_эффекты_крупно",
+      "resolution": [
+        1100,
+        1000
+      ],
+      "engine": "CYCLES",
+      "samples": 48,
+      "exposure": 0.0
+    },
+    {
+      "scene": "Будуар — итоговая сцена",
+      "active_camera": "01_Общий_главный",
+      "resolution": [
+        1500,
+        1125
+      ],
+      "engine": "CYCLES",
+      "samples": 48,
+      "exposure": -0.15000000596046448
+    }
+  ]
+}

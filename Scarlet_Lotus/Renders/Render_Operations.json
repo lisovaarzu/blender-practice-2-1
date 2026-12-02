@@ -1,0 +1,282 @@
+[
+  {
+    "image": "Wear_Vanity_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Vanity before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Vanity_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Vanity before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Vanity_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Vanity before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Metal_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Metal before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Metal_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Metal before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Lacquer_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Lacquer before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Lacquer_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Lacquer before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Casket_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Casket before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Casket_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Casket before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Vanity_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Vanity before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Vanity_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Vanity before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Metal_Before.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Metal before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "Wear_Metal_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Wear_Source.blend",
+    "samples_max": 48,
+    "resolution": [
+      1100,
+      1000
+    ],
+    "camera": "Identical Metal before-after camera",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": 0.0
+  },
+  {
+    "image": "01_Main_After_FBX.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1500,
+      1125
+    ],
+    "camera": "01_Main",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  },
+  {
+    "image": "02_Opposite.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1400,
+      1050
+    ],
+    "camera": "02_Opposite",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  },
+  {
+    "image": "03_High.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1400,
+      1050
+    ],
+    "camera": "03_High",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  },
+  {
+    "image": "04_Vanity.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1400,
+      1050
+    ],
+    "camera": "04_Vanity",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  },
+  {
+    "image": "05_Jewels.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1400,
+      1050
+    ],
+    "camera": "05_Jewels",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  },
+  {
+    "image": "06_Fabric.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1400,
+      1050
+    ],
+    "camera": "06_Fabric",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  },
+  {
+    "image": "10_Dress.png",
+    "source_blend": "/workspace/Scarlet_Lotus/Assembly_04/Scarlet_Lotus_Baked_Review.blend",
+    "samples_max": 48,
+    "resolution": [
+      1400,
+      1050
+    ],
+    "camera": "10_Dress",
+    "seed": 41,
+    "denoising": "OIDN 2.5.1 RT HDR high + actual Cycles Albedo/Normal guides",
+    "AgX_look": "AgX - Medium High Contrast",
+    "exposure_EV": -0.15000000596046448
+  }
+]

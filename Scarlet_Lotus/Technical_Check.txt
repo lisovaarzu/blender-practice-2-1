@@ -1,0 +1,89 @@
+ТЕХНИЧЕСКАЯ ПРОВЕРКА — SCARLET LOTUS FINAL
+Версия визуально утверждена пользователем. DOCX не создавался по прямому указанию пользователя.
+
+ФАЙЛЫ И ПЕРЕНОС
+Blender: 4.3.2. Итоговый файл Scarlet_Lotus_Final.blend сохранён с компрессией и упакованными текстурами.
+Файл повторно открыт в /workspace/Scarlet_Lotus_Isolated_Check без Baked_PBR/Textures/Decor рядом. Все 126 файловых изображений декодированы последовательно: 0 доступных внешних путей, 0 потерянных изображений. Это фактическая проверка автономности, не только флаг Pack Resources.
+Включены 16 камер, 22 источника света, исходные сцены материалов/бокового освещения и четыре отдельные студийные сцены металла, дерева, лака дракона и шкатулки. Новые рендеры для публикации не создавались.
+Итоговый FBX повторно импортирован в пустую сцену Blender: 2223 mesh-объекта, 1790062 треугольника, отсутствующих изображений после подключения готовых PBR — 0.
+FBX побайтно совпадает с утверждённым экспортом, на котором ранее фактически проверены габариты (макс. ошибка 4.77e-7 м) и сделан основной рендер. Изменено имя файла. Нативный FBX переносит основные связи; дополнительные Principled-каналы восстанавливает Import_Finished_PBR_FBX.py. Этот скрипт отдельно проверен на импорте в пустую сцену.
+Все технические карты внешние и доступны отдельно. Рендеры, исходные фотографии, PSD и стадии не зависят от загрузки BLEND.
+
+ГЕОМЕТРИЯ
+Видимая комната с учётом вычисленной геометрии: 1 790 062 треугольника, 2 223 отдельных mesh-объекта. Студийные сцены используют те же данные геометрии, поэтому их экземпляры не прибавлены повторно. Внешняя нейтральная студийная плоскость не входит в бюджет комнаты.
+Нечисловые координаты вершин: 0; нечисловые UV-компоненты: 0; нечисловые нормали полигонов: 0. На комнатных объектах есть PainterUV (UV0) и PhotoUV (UV1).
+В финальной комнате модификаторы утверждённых форм уже вычислены; повторного неуправляемого Subdivision Surface/разрешения кривых не добавлено. Агрессивный Decimate всей комнаты не применялся.
+Замечание проверки: найдено 11 024 треугольника с площадью меньше 1e-14 м². Они входят в указанную статистику; это не объявляется полностью очищенной топологией. После утверждения вида геометрия не изменялась. При дальнейшей оптимизации можно локально удалить вырожденные грани с проверкой нормалей и повторным экспортом. Автоматическая глобальная сварка не выполнялась.
+Глобальный автоматический поиск всех самопересечений/совпадающих поверхностей не выполнялся. Декоративные накладки и многослойная ткань намеренно расположены близко; пустая формулировка «все пересечения исключены» не используется.
+
+СТАТИСТИКА ПО КОЛЛЕКЦИЯМ
+Коллекция | Объекты | Треугольники
+01_Architecture | 110 | 14984
+02_Carved_Cabinet | 110 | 90140
+03_Three_Fold_Screen | 66 | 11064
+04_Rug_And_Pouf | 295 | 31476
+05_Dragon_Pedestal | 22 | 6976
+06_Vanity_Cosmetics | 129 | 53708
+07_Porcelain_And_Blossoms | 272 | 38672
+08_Jewellery_Casket_And_Fan | 163 | 24670
+09_Personal_Boxes_And_Jade | 8 | 5324
+10_Lotus_Wall_Scroll | 26 | 2444
+11_Chinese_Lanterns | 82 | 9444
+A_Vanity_Rebuilt | 109 | 41312
+B_Mirror_Rebuilt | 374 | 148512
+C_Curtains_Rebuilt | 58 | 102972
+D_Gown_Rebuilt | 395 | 408080
+E_Dragon_Replacement | 4 | 800284
+
+30 НАИБОЛЕЕ ТЯЖЁЛЫХ ОБЪЕКТОВ С УЧЁТОМ ВЫЧИСЛЕННОЙ ГЕОМЕТРИИ
+Объект | Коллекция | Треугольники | Необработанные модификаторы
+CC0 Chinese dragon • Grab3D | E_Dragon_Replacement | 800000 | нет
+Shallow gold dragon crest • derivative of CC0 asset | 02_Carved_Cabinet | 64000 | нет
+Soft full skirt layer 1 | D_Gown_Rebuilt | 37696 | нет
+Soft full skirt layer 2 | D_Gown_Rebuilt | 37696 | нет
+Soft full skirt layer 3 | D_Gown_Rebuilt | 37696 | нет
+Pooled embroidered silk train | D_Gown_Rebuilt | 37696 | нет
+Broad transparent embroidered cape | D_Gown_Rebuilt | 35696 | нет
+Broad transparent embroidered cape.001 | D_Gown_Rebuilt | 35696 | нет
+Continuous softly gathered velvet | C_Curtains_Rebuilt | 33816 | нет
+Continuous softly gathered velvet.001 | C_Curtains_Rebuilt | 33816 | нет
+Fine continuous translucent voile | C_Curtains_Rebuilt | 26256 | нет
+Soft wide falling sleeve | D_Gown_Rebuilt | 14576 | нет
+Soft wide falling sleeve.001 | D_Gown_Rebuilt | 14576 | нет
+Broad bowed rose overskirt | D_Gown_Rebuilt | 14200 | нет
+Broad bowed rose overskirt.001 | D_Gown_Rebuilt | 14200 | нет
+Tailored soft hollow bodice | D_Gown_Rebuilt | 13280 | нет
+Soft convex pouf cushion | 04_Rug_And_Pouf | 7448 | нет
+Wide embroidered imperial belt | D_Gown_Rebuilt | 4208 | нет
+Palette machined metal cover | 06_Vanity_Cosmetics | 3444 | нет
+Fine scalloped train border | D_Gown_Rebuilt | 2640 | нет
+Individual natural brush hairs | 06_Vanity_Cosmetics | 2640 | нет
+Individual natural brush hairs.001 | 06_Vanity_Cosmetics | 2640 | нет
+Individual natural brush hairs.002 | 06_Vanity_Cosmetics | 2640 | нет
+Individual natural brush hairs.003 | 06_Vanity_Cosmetics | 2640 | нет
+Individual natural brush hairs.004 | 06_Vanity_Cosmetics | 2640 | нет
+Individual natural brush hairs.005 | 06_Vanity_Cosmetics | 2640 | нет
+Overlapping Chinese cross collar | D_Gown_Rebuilt | 2456 | нет
+Overlapping Chinese cross collar.001 | D_Gown_Rebuilt | 2456 | нет
+Slanted scarlet lipstick bullet | 06_Vanity_Cosmetics | 2456 | нет
+Moulded gold frame | B_Mirror_Rebuilt | 2048 | нет
+
+МАТЕРИАЛЫ И РЕАЛЬНОЕ ЗАПЕКАНИЕ
+Использованы все восемь фотографий пользователя. Оригиналы JPEG сохранены без изменения байтов. Сет Textures содержит по каждому источнику BaseColor/Roughness/Normal OpenGL/Height 2048²; для металла также Metallic. Размещение и фактические операции — Material_Application_RU.txt и Source_Material_Assignments.json.
+16 уникальных атласов PBR: архитектура и платье 4096², остальные 2048². Base Color sRGB, данные Non-Color, tangent-space Normal OpenGL. Технические файлы PNG 16 бит. Максимальная ошибка round-trip технических PNG в реальных логах около 7.7e-6.
+Тайловость относится к восьми исходным комплектам, а не к уникальным UV-атласам объектов. Сохранены Offset 1024 px и проверки 3×3; числовые пограничные показатели — Checks/Texture_Seam_Measurements.json. Эта метрика не заменяет визуальной проверки и не объявляется идеальным равенством всех крайних пикселей.
+Реальные геометрические Convexity/Concavity, AO 30 мм, Edge Wear, Dirt, Scratches, Material Damage, Roughness Variation запечены в карты. Маски доступны в каждом PBR-наборе; логи Bake_Log.json содержат фактически выполненные операции/время. Однородные свойства сохранены константами, а не выданы за лучевое запекание.
+Кривизна/WS Normal/Position Blender Z-up — реальные вспомогательные карты. В комплекте Substance даны три готовых FBX, законченные PBR, ID, реальные карты и инструкция. Substance Painter здесь не запускался, SPP не создан. Если преподаватель требует факт использования именно этой программы, этот факт настоящей поставкой не подтверждается.
+Фотографические Normal являются частотно ограниченной оценкой рельефа, не результатом измеренного high-poly сканирования. Прожилки камня не превращены в глубокие трещины.
+Настоящие многослойные PSD созданы ImageMagick; Photoshop не запускался. Исходные кадры/стадии сохранены, фиктивных скриншотов программ нет.
+
+РЕНДЕРЫ И ПОВТОРЕНИЕ
+Готовые PNG — реальные Cycles-рендеры. Основной общий ракурс получен после фактического импорта полного FBX; остальные итоговые общие и крупные планы — из утверждённой сцены с запечёнными материалами. Сравнения до/после сняты с одинаковыми светом, камерой и seed.
+Шумоподавление готовых изображений — официальный Open Image Denoise 2.5.1 RT HDR high с реальными Albedo/Normal guides; без генеративной дорисовки. В исходной сборке Blender внутренний OIDN недоступен. Поэтому настройка use_denoising в сохранённой сцене выключена, а реальные параметры света, камеры и Cycles сохранены. На вашем компьютере можно включить OpenImageDenoise в стандартном Blender; небольшие отличия фильтрации ожидаемы.
+Подробности переключения сцен/камер — Cameras_And_Lighting_RU.txt.
+
+ЛИЦЕНЗИЯ
+Статуэтка дракона основана на разрешённом CC0 ассете Grab3D с раскрытым AI-assisted происхождением. Лицензия приложена. Остальные собственные фотографии не заменялись этим ассетом.
+
+ПУБЛИКАЦИЯ
+Отдельная ветка scarlet-lotus-final в lisovaarzu/blender-practice-2-1. Предыдущие ветки и файлы не редактировались. Тяжёлые BLEND/FBX и PBR-наборы — отдельные assets релиза scarlet-lotus-final-v1; исходники/PSD/стадии/базовые текстуры/рендеры/документация — обычные файлы в папке Scarlet_Lotus ветки. SHA256SUMS.txt содержит хеши Release-assets.

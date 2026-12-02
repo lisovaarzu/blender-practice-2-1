@@ -1,0 +1,42 @@
+{
+  "group": "01_Architecture",
+  "triangles": 14984,
+  "objects": 110,
+  "uv0": "PainterUV",
+  "uv1": "PhotoUV",
+  "size": 4096,
+  "maps": {
+    "AO": "Baked_PBR/01_Architecture/AO.png",
+    "BaseColor": "Baked_PBR/01_Architecture/BaseColor.png",
+    "Properties_Rough_Metal_Opacity": "Baked_PBR/01_Architecture/Properties_Rough_Metal_Opacity.png",
+    "Roughness": "Baked_PBR/01_Architecture/Roughness.png",
+    "Metallic": "Baked_PBR/01_Architecture/Metallic.png",
+    "Opacity": "Baked_PBR/01_Architecture/Opacity.png",
+    "Opacity_RGBA": "Baked_PBR/01_Architecture/Opacity_RGBA.png",
+    "Properties_Transmission_Coat_Sheen": "Baked_PBR/01_Architecture/Properties_Transmission_Coat_Sheen.png",
+    "Transmission": "Baked_PBR/01_Architecture/Transmission.png",
+    "CoatWeight": "Baked_PBR/01_Architecture/CoatWeight.png",
+    "SheenWeight": "Baked_PBR/01_Architecture/SheenWeight.png",
+    "IOR": "Baked_PBR/01_Architecture/IOR.png",
+    "Normal_OpenGL": "Baked_PBR/01_Architecture/Normal_OpenGL.png",
+    "Masks_Edge_Dirt_Scratches": "Baked_PBR/01_Architecture/Masks_Edge_Dirt_Scratches.png",
+    "Masks_Damage_Curvature_Roughness": "Baked_PBR/01_Architecture/Masks_Damage_Curvature_Roughness.png",
+    "Emission_Half": "Baked_PBR/01_Architecture/Emission_Half.png"
+  },
+  "Shader_Based_On_Original_Photos": true,
+  "Substance_Painter_Executed": false,
+  "masks": {
+    "Masks_Edge_Dirt_Scratches.png": [
+      "R EdgeWear",
+      "G Dirt",
+      "B Scratches"
+    ],
+    "Masks_Damage_Curvature_Roughness.png": [
+      "R MaterialDamage",
+      "G signed curvature 0.5 neutral",
+      "B roughness variation 0.5 neutral"
+    ]
+  },
+  "IOR_decode": "multiply pixel value by 3",
+  "bake_complete": true
+}

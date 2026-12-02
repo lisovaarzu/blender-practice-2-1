@@ -1,0 +1,45 @@
+{
+  "group": "08_Jewellery_Casket_And_Fan",
+  "triangles": 24670,
+  "objects": 163,
+  "uv0": "PainterUV",
+  "uv1": "PhotoUV",
+  "size": 2048,
+  "maps": {
+    "AO": "Baked_PBR/08_Jewellery_Casket_And_Fan/AO.png",
+    "BaseColor": "Baked_PBR/08_Jewellery_Casket_And_Fan/BaseColor.png",
+    "Roughness": "Baked_PBR/08_Jewellery_Casket_And_Fan/Roughness.png",
+    "Metallic": "Baked_PBR/08_Jewellery_Casket_And_Fan/Metallic.png",
+    "Opacity": "Baked_PBR/08_Jewellery_Casket_And_Fan/Opacity.png",
+    "Opacity_RGBA": "Baked_PBR/08_Jewellery_Casket_And_Fan/Opacity_RGBA.png",
+    "Transmission": "Baked_PBR/08_Jewellery_Casket_And_Fan/Transmission.png",
+    "CoatWeight": "Baked_PBR/08_Jewellery_Casket_And_Fan/CoatWeight.png",
+    "SheenWeight": "Baked_PBR/08_Jewellery_Casket_And_Fan/SheenWeight.png",
+    "IOR": "Baked_PBR/08_Jewellery_Casket_And_Fan/IOR.png",
+    "Normal_OpenGL": "Baked_PBR/08_Jewellery_Casket_And_Fan/Normal_OpenGL.png",
+    "Masks_Edge_Dirt_Scratches": "Baked_PBR/08_Jewellery_Casket_And_Fan/Masks_Edge_Dirt_Scratches.png",
+    "Masks_Damage_Curvature_Roughness": "Baked_PBR/08_Jewellery_Casket_And_Fan/Masks_Damage_Curvature_Roughness.png",
+    "WorldNormal_BlenderZup": "Baked_PBR/08_Jewellery_Casket_And_Fan/WorldNormal_BlenderZup.png",
+    "Position_BlenderZup": "Baked_PBR/08_Jewellery_Casket_And_Fan/Position_BlenderZup.png",
+    "MaterialID": "Baked_PBR/08_Jewellery_Casket_And_Fan/MaterialID.png",
+    "Before_BaseColor": "Baked_PBR/08_Jewellery_Casket_And_Fan/Before_BaseColor.png",
+    "Before_Roughness": "Baked_PBR/08_Jewellery_Casket_And_Fan/Before_Roughness.png",
+    "Before_Normal_OpenGL": "Baked_PBR/08_Jewellery_Casket_And_Fan/Before_Normal_OpenGL.png"
+  },
+  "Shader_Based_On_Original_Photos": true,
+  "Substance_Painter_Executed": false,
+  "masks": {
+    "Masks_Edge_Dirt_Scratches.png": [
+      "R EdgeWear",
+      "G Dirt",
+      "B Scratches"
+    ],
+    "Masks_Damage_Curvature_Roughness.png": [
+      "R MaterialDamage",
+      "G signed curvature 0.5 neutral",
+      "B roughness variation 0.5 neutral"
+    ]
+  },
+  "IOR_decode": "multiply pixel value by 3",
+  "bake_complete": true
+}

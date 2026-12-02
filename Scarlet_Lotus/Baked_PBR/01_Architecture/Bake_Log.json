@@ -1,0 +1,128 @@
+[
+  {
+    "map": "AO",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 16,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 143.41,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "AO.png"
+  },
+  {
+    "map": "BaseColor",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 55.75,
+    "technical_roundtrip_max_abs_error": null,
+    "file": "BaseColor.png"
+  },
+  {
+    "map": "Properties_Rough_Metal_Opacity",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 128.66,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "Properties_Rough_Metal_Opacity.png"
+  },
+  {
+    "map": "Properties_Transmission_Coat_Sheen",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 29.57,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "Properties_Transmission_Coat_Sheen.png"
+  },
+  {
+    "map": "IOR",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 0,
+    "engine": "Blender generated data image",
+    "operation": "Exact uniform source IOR 1.5 / 3; constant data image, no ray bake",
+    "frame": 2,
+    "seconds": 2.3,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "IOR.png"
+  },
+  {
+    "map": "Normal_OpenGL",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 8,
+    "engine": "Cycles CPU",
+    "operation": "Tangent OpenGL Normal bake",
+    "frame": 2,
+    "seconds": 227.36,
+    "technical_roundtrip_max_abs_error": 7.62939453125e-06,
+    "file": "Normal_OpenGL.png"
+  },
+  {
+    "map": "Masks_Edge_Dirt_Scratches",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 46.1,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "Masks_Edge_Dirt_Scratches.png"
+  },
+  {
+    "map": "Masks_Damage_Curvature_Roughness",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 48.18,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "Masks_Damage_Curvature_Roughness.png"
+  },
+  {
+    "map": "Emission_Half",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "samples": 4,
+    "engine": "Cycles CPU",
+    "operation": "EMIT bake of actual shader property or geometric mask",
+    "frame": 2,
+    "seconds": 34.0,
+    "technical_roundtrip_max_abs_error": 0.0,
+    "file": "Emission_Half.png"
+  }
+]

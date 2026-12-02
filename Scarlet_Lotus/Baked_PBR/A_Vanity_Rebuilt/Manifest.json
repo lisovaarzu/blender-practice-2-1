@@ -1,0 +1,45 @@
+{
+  "group": "A_Vanity_Rebuilt",
+  "triangles": 41312,
+  "objects": 109,
+  "uv0": "PainterUV",
+  "uv1": "PhotoUV",
+  "size": 2048,
+  "maps": {
+    "AO": "Baked_PBR/A_Vanity_Rebuilt/AO.png",
+    "BaseColor": "Baked_PBR/A_Vanity_Rebuilt/BaseColor.png",
+    "Roughness": "Baked_PBR/A_Vanity_Rebuilt/Roughness.png",
+    "Metallic": "Baked_PBR/A_Vanity_Rebuilt/Metallic.png",
+    "Opacity": "Baked_PBR/A_Vanity_Rebuilt/Opacity.png",
+    "Opacity_RGBA": "Baked_PBR/A_Vanity_Rebuilt/Opacity_RGBA.png",
+    "Transmission": "Baked_PBR/A_Vanity_Rebuilt/Transmission.png",
+    "CoatWeight": "Baked_PBR/A_Vanity_Rebuilt/CoatWeight.png",
+    "SheenWeight": "Baked_PBR/A_Vanity_Rebuilt/SheenWeight.png",
+    "IOR": "Baked_PBR/A_Vanity_Rebuilt/IOR.png",
+    "Normal_OpenGL": "Baked_PBR/A_Vanity_Rebuilt/Normal_OpenGL.png",
+    "Masks_Edge_Dirt_Scratches": "Baked_PBR/A_Vanity_Rebuilt/Masks_Edge_Dirt_Scratches.png",
+    "Masks_Damage_Curvature_Roughness": "Baked_PBR/A_Vanity_Rebuilt/Masks_Damage_Curvature_Roughness.png",
+    "WorldNormal_BlenderZup": "Baked_PBR/A_Vanity_Rebuilt/WorldNormal_BlenderZup.png",
+    "Position_BlenderZup": "Baked_PBR/A_Vanity_Rebuilt/Position_BlenderZup.png",
+    "MaterialID": "Baked_PBR/A_Vanity_Rebuilt/MaterialID.png",
+    "Before_BaseColor": "Baked_PBR/A_Vanity_Rebuilt/Before_BaseColor.png",
+    "Before_Roughness": "Baked_PBR/A_Vanity_Rebuilt/Before_Roughness.png",
+    "Before_Normal_OpenGL": "Baked_PBR/A_Vanity_Rebuilt/Before_Normal_OpenGL.png"
+  },
+  "Shader_Based_On_Original_Photos": true,
+  "Substance_Painter_Executed": false,
+  "masks": {
+    "Masks_Edge_Dirt_Scratches.png": [
+      "R EdgeWear",
+      "G Dirt",
+      "B Scratches"
+    ],
+    "Masks_Damage_Curvature_Roughness.png": [
+      "R MaterialDamage",
+      "G signed curvature 0.5 neutral",
+      "B roughness variation 0.5 neutral"
+    ]
+  },
+  "IOR_decode": "multiply pixel value by 3",
+  "bake_complete": true
+}
