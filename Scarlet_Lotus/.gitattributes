@@ -2,3 +2,5 @@ Scarlet_Lotus_Final.blend filter=lfs diff=lfs merge=lfs -text
 Scarlet_Lotus_Final.fbx filter=lfs diff=lfs merge=lfs -text
 Substance_Painter_Ready.zip filter=lfs diff=lfs merge=lfs -text
 PBR_Packages/*.zip filter=lfs diff=lfs merge=lfs -text
+Scarlet_Lotus_Optimized.blend filter=lfs diff=lfs merge=lfs -text
+Scarlet_Lotus_Optimized_Embedded.fbx filter=lfs diff=lfs merge=lfs -text

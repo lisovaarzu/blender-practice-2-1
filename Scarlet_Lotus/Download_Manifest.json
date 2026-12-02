@@ -131,5 +131,21 @@
     "sha256": "6d5cfe198190cdeb0f47b608160e91a9f2a2747e7c25491c6d57a354708b67bd",
     "download_url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Substance_Painter_Ready.zip",
     "repository_path": "Scarlet_Lotus/Substance_Painter_Ready.zip"
+  },
+  {
+    "file": "Scarlet_Lotus_Optimized.blend",
+    "sha256": "bfa2e970d7357a4cc5763bd9c5a86933b5f9385dbaffea1d3606d5ddbed6285f",
+    "bytes": 582236852,
+    "download_url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Optimized.blend",
+    "repository_path": "Scarlet_Lotus/Scarlet_Lotus_Optimized.blend",
+    "role": "optimized with original full-quality packed materials"
+  },
+  {
+    "file": "Scarlet_Lotus_Optimized_Embedded.fbx",
+    "sha256": "6f847f67e9f4a303b93592fb1ece8feffa293cf8c6589f61c64ca68467efb15d",
+    "bytes": 129580092,
+    "download_url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Optimized_Embedded.fbx",
+    "repository_path": "Scarlet_Lotus/Scarlet_Lotus_Optimized_Embedded.fbx",
+    "role": "optimized; FBX includes embedded texture payloads"
   }
 ]

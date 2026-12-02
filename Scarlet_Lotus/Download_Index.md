@@ -2,6 +2,13 @@
 
 BLEND/FBX/PBR/Painter: фактическое содержимое Git LFS. Остальные файлы: обычные raw-ссылки GitHub. Бинарные файлы не объединены в один обязательный архив.
 
+## Новые оптимизированные автономные файлы
+
+- [Scarlet_Lotus_Optimized.blend](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Optimized.blend) — 555.3 МиБ.
+- [Scarlet_Lotus_Optimized_Embedded.fbx](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Optimized_Embedded.fbx) — 123.6 МиБ.
+
+Предыдущие высокополигональные файлы и исходные материалы ниже сохранены. Для нового FBX не нужны внешние карты или скрипты.
+
 ## Готовая сцена и финальные карты
 
 | Файл | Прямая загрузка | Размер |
