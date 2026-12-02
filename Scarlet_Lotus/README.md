@@ -4,35 +4,37 @@
 
 ## Скачать итоговую сцену
 
-- [Scarlet_Lotus_Final.blend — автономный BLEND, все текстуры внутри](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/Scarlet_Lotus_Final.blend)
-- [Scarlet_Lotus_Final.fbx](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/Scarlet_Lotus_Final.fbx)
-- [Дополнительный комплект Substance Painter](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/Substance_Painter_Ready.zip)
-- [Все отдельные загрузки релиза](https://github.com/lisovaarzu/blender-practice-2-1/releases/tag/scarlet-lotus-final-v1)
+- [Scarlet_Lotus_Final.blend — автономный BLEND, все текстуры внутри](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Final.blend)
+- [Scarlet_Lotus_Final.fbx](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Final.fbx)
+- [Дополнительный комплект Substance Painter](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Substance_Painter_Ready.zip)
+- [Полный указатель прямых загрузок](Download_Index.md)
 
 Для BLEND достаточно скачать один файл: 126 файловых изображений упакованы и проверены открытием без внешних папок. Внутри 16 камер, 22 источника света, сцены общих ракурсов, крупных планов и нейтральных материалов.
 
 Для FBX скачайте нужные PBR-наборы ниже (либо все через `python Download_PBR_Maps.py`), распакуйте в эту папку и положите сюда итоговый FBX. В Blender запустите `Import_Finished_PBR_FBX.py`: он автоматически подключает уже законченные карты, включая дополнительные каналы. Рисовать или создавать маски заново не нужно.
 
+Крупные файлы хранятся стандартным Git LFS. Ссылки ниже ведут на фактическое бинарное содержимое, а не на текстовые указатели. Через Git используйте `git lfs install` и клонируйте ветку `scarlet-lotus-final`. Для разовой загрузки установка Git LFS не нужна: достаточно прямых ссылок.
+
 ## Готовые PBR-наборы по коллекциям
 
 | Набор | Загрузка | Размер |
 |---|---|---|
-| 01_Architecture | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_01_Architecture.zip) | 176.6 МиБ |
-| 02_Carved_Cabinet | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_02_Carved_Cabinet.zip) | 55.5 МиБ |
-| 03_Three_Fold_Screen | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_03_Three_Fold_Screen.zip) | 52.6 МиБ |
-| 04_Rug_And_Pouf | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_04_Rug_And_Pouf.zip) | 31.6 МиБ |
-| 05_Dragon_Pedestal | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_05_Dragon_Pedestal.zip) | 59.7 МиБ |
-| 06_Vanity_Cosmetics | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_06_Vanity_Cosmetics.zip) | 38.5 МиБ |
-| 07_Porcelain_And_Blossoms | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_07_Porcelain_And_Blossoms.zip) | 29.1 МиБ |
-| 08_Jewellery_Casket_And_Fan | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_08_Jewellery_Casket_And_Fan.zip) | 82.2 МиБ |
-| 09_Personal_Boxes_And_Jade | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_09_Personal_Boxes_And_Jade.zip) | 25.9 МиБ |
-| 10_Lotus_Wall_Scroll | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_10_Lotus_Wall_Scroll.zip) | 11.5 МиБ |
-| 11_Chinese_Lanterns | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_11_Chinese_Lanterns.zip) | 49.2 МиБ |
-| A_Vanity_Rebuilt | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_A_Vanity_Rebuilt.zip) | 70.6 МиБ |
-| B_Mirror_Rebuilt | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_B_Mirror_Rebuilt.zip) | 95.9 МиБ |
-| C_Curtains_Rebuilt | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_C_Curtains_Rebuilt.zip) | 45.9 МиБ |
-| D_Gown_Rebuilt | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_D_Gown_Rebuilt.zip) | 160.5 МиБ |
-| E_Dragon_Replacement | [ZIP](https://github.com/lisovaarzu/blender-practice-2-1/releases/download/scarlet-lotus-final-v1/PBR_E_Dragon_Replacement.zip) | 34.9 МиБ |
+| 01_Architecture | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_01_Architecture.zip) | 176.6 МиБ |
+| 02_Carved_Cabinet | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_02_Carved_Cabinet.zip) | 55.5 МиБ |
+| 03_Three_Fold_Screen | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_03_Three_Fold_Screen.zip) | 52.6 МиБ |
+| 04_Rug_And_Pouf | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_04_Rug_And_Pouf.zip) | 31.6 МиБ |
+| 05_Dragon_Pedestal | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_05_Dragon_Pedestal.zip) | 59.7 МиБ |
+| 06_Vanity_Cosmetics | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_06_Vanity_Cosmetics.zip) | 38.5 МиБ |
+| 07_Porcelain_And_Blossoms | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_07_Porcelain_And_Blossoms.zip) | 29.1 МиБ |
+| 08_Jewellery_Casket_And_Fan | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_08_Jewellery_Casket_And_Fan.zip) | 82.2 МиБ |
+| 09_Personal_Boxes_And_Jade | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_09_Personal_Boxes_And_Jade.zip) | 25.9 МиБ |
+| 10_Lotus_Wall_Scroll | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_10_Lotus_Wall_Scroll.zip) | 11.5 МиБ |
+| 11_Chinese_Lanterns | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_11_Chinese_Lanterns.zip) | 49.2 МиБ |
+| A_Vanity_Rebuilt | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_A_Vanity_Rebuilt.zip) | 70.6 МиБ |
+| B_Mirror_Rebuilt | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_B_Mirror_Rebuilt.zip) | 95.9 МиБ |
+| C_Curtains_Rebuilt | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_C_Curtains_Rebuilt.zip) | 45.9 МиБ |
+| D_Gown_Rebuilt | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_D_Gown_Rebuilt.zip) | 160.5 МиБ |
+| E_Dragon_Replacement | [ZIP](https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_E_Dragon_Replacement.zip) | 34.9 МиБ |
 
 Все ZIP распаковываются в `Baked_PBR/<коллекция>`. Материалы атласные: Base Color sRGB, Normal OpenGL и остальные данные Non-Color. Технические карты 16-битные. Архитектура/платье 4096², остальные 2048². Отдельные каналы сохранены для прозрачности, лака, IOR, свечения и sheen.
 

@@ -2,7 +2,7 @@
 from pathlib import Path
 import urllib.request,json,hashlib,zipfile,tempfile,os
 ROOT=Path(__file__).resolve().parent
-assets=json.loads((ROOT/'Release_Assets_Manifest.json').read_text(encoding='utf-8'))
+assets=json.loads((ROOT/'Download_Manifest.json').read_text(encoding='utf-8'))
 for item in assets:
  if not item['file'].startswith('PBR_'):continue
  print('Downloading',item['file'],flush=True)

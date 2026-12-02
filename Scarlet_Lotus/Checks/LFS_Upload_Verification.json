@@ -1,0 +1,140 @@
+{
+  "repository": "lisovaarzu/blender-practice-2-1",
+  "branch": "scarlet-lotus-final",
+  "method": "Standard Git LFS batch/basic upload and server verify; fresh download batch per object",
+  "objects": [
+    {
+      "file": "PBR_01_Architecture.zip",
+      "oid_sha256": "30aed67900034db2af28fd93c9c02dde4afffa36a458de242f3aba3b266f9474",
+      "bytes": 185160617,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_02_Carved_Cabinet.zip",
+      "oid_sha256": "65c47ac8f61b3fc3d71a1c0a216f8b30bf51b2a9a8ba7c5d54ecef4b283e2c46",
+      "bytes": 58182127,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_03_Three_Fold_Screen.zip",
+      "oid_sha256": "51be5acf0e3fd83624bf9adb37678526ad4878862e0a484f5e75ff7a479c55ef",
+      "bytes": 55160070,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_04_Rug_And_Pouf.zip",
+      "oid_sha256": "22f645c705751654fda2d209fea0cc26686fde5bb2c036e1794ca54ddb6c2903",
+      "bytes": 33183968,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_05_Dragon_Pedestal.zip",
+      "oid_sha256": "65c417d89c486b0c25cc953340e4fe5f58049d3852738eb853ea254b440bd1a2",
+      "bytes": 62604766,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_06_Vanity_Cosmetics.zip",
+      "oid_sha256": "df01583bcdac18de80fd838886b78c4b99fc5d600114e284482176854fdcdf85",
+      "bytes": 40402096,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_07_Porcelain_And_Blossoms.zip",
+      "oid_sha256": "1b2d261a793cc332fba526d509b831215e368a4d0584f7b5ec0db9999d793beb",
+      "bytes": 30522755,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_08_Jewellery_Casket_And_Fan.zip",
+      "oid_sha256": "af274d876fe9828ad838da95124cfd1a712582ec731ccf8b90ee3b69b874fd1f",
+      "bytes": 86236347,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_09_Personal_Boxes_And_Jade.zip",
+      "oid_sha256": "54e5668652ab599c1e9ce4005bf30c038909a19347fc79d555a8f929b05f6f06",
+      "bytes": 27152298,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_10_Lotus_Wall_Scroll.zip",
+      "oid_sha256": "6f3b0517d64f870a730e8c94f6b8ddb2fb3882d0370e0533df46e2b2aec03890",
+      "bytes": 12096832,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_11_Chinese_Lanterns.zip",
+      "oid_sha256": "e35d460b456d1ac7ef474d1101a421335dc8870c0588c8dab18dbaef95fd0050",
+      "bytes": 51610679,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_A_Vanity_Rebuilt.zip",
+      "oid_sha256": "ae934c3cc0f978028f489cb87e712f667de6d0d70b77ed6a34cf4979907d56f7",
+      "bytes": 74005331,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_B_Mirror_Rebuilt.zip",
+      "oid_sha256": "c43523125176ec782bd475d75e5412dba03d78c03ed767ccb6b361a5b84f4b42",
+      "bytes": 100533173,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_C_Curtains_Rebuilt.zip",
+      "oid_sha256": "e82de9ad8c03a94f883ffb997dff4b1a123fe46340364ed4f1c6c9c6ca0474de",
+      "bytes": 48093280,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_D_Gown_Rebuilt.zip",
+      "oid_sha256": "37eb33091941a2fea4efa73d297f1d24c01213d7d4023e0d8a3e3257d6debb29",
+      "bytes": 168333306,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "PBR_E_Dragon_Replacement.zip",
+      "oid_sha256": "6d2ca3e58a84c582e34d297fd4b03eaf853bf5c6d87690fa2b74e3baa5f59f10",
+      "bytes": 36578196,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "Scarlet_Lotus_Final.blend",
+      "oid_sha256": "4aa002a2654a10e4a69aca323c102665f652e98accb08f3f711a7b1fb3151c9e",
+      "bytes": 608323477,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "Scarlet_Lotus_Final.fbx",
+      "oid_sha256": "c4f9c64fc3797253666ab3d4cd57b581a3929c60c5037968cd6246bafa42c790",
+      "bytes": 158532540,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    },
+    {
+      "file": "Substance_Painter_Ready.zip",
+      "oid_sha256": "6d5cfe198190cdeb0f47b608160e91a9f2a2747e7c25491c6d57a354708b67bd",
+      "bytes": 270006401,
+      "server_upload_verified": true,
+      "fresh_download_action_available": true
+    }
+  ]
+}
