@@ -207,3 +207,5 @@ BLEND/FBX/PBR/Painter: фактическое содержимое Git LFS. Ос
 - [Import_Finished_PBR_FBX.py](https://raw.githubusercontent.com/lisovaarzu/blender-practice-2-1/refs/heads/scarlet-lotus-final/Scarlet_Lotus/Import_Finished_PBR_FBX.py)
 - [Download_PBR_Maps.py](https://raw.githubusercontent.com/lisovaarzu/blender-practice-2-1/refs/heads/scarlet-lotus-final/Scarlet_Lotus/Download_PBR_Maps.py)
 - [SHA256SUMS.txt](https://raw.githubusercontent.com/lisovaarzu/blender-practice-2-1/refs/heads/scarlet-lotus-final/Scarlet_Lotus/SHA256SUMS.txt)
+
+- [Фактическая проверка публикации и прямых загрузок](https://raw.githubusercontent.com/lisovaarzu/blender-practice-2-1/refs/heads/scarlet-lotus-final/Scarlet_Lotus/Checks/Publication_Verification.json)

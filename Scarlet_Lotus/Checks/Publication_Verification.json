@@ -1,0 +1,163 @@
+{
+  "repository": "lisovaarzu/blender-practice-2-1",
+  "branch": "scarlet-lotus-final",
+  "verified_content_commit": "78d902bf2bffcb689d9f9ee4f974db68dfb725d9",
+  "all_prior_branch_refs_unchanged": true,
+  "prior_branches_checked": {
+    "refs/heads/1.1-ispravleno": "2341f2a090153c471617ac23526245000b8b8868",
+    "refs/heads/Mi_Yue_Final": "21f91ded0d54d5cb5a1d0fa03b03624a1ec85244",
+    "refs/heads/Mi_Yue_Preview": "39cf5a797a466bf9256ba062cd597d447b992128",
+    "refs/heads/Mi_Yue_Textured": "94acbc65e514edd18928a997412ce8a3de346a23",
+    "refs/heads/Perfume_2_2": "5148af70e50cb9b515181b7c8cfb1fe0f5f9a179",
+    "refs/heads/deliverables-v2.0": "c058fc6dcf84f9e4a437fcc3b30604e90268e014",
+    "refs/heads/main": "df519645aae49f67b34d4dcb5eb7eb692b7bb4e7",
+    "refs/heads/uv-revision-review": "15f09ddfaac5b389e497e0a62a8f4a021b45210c"
+  },
+  "19_large_files_stored_with_standard_git_lfs": true,
+  "direct_binary_downloads": [
+    {
+      "file": "PBR_01_Architecture.zip",
+      "http_status": 206,
+      "bytes": 185160617,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_01_Architecture.zip"
+    },
+    {
+      "file": "PBR_02_Carved_Cabinet.zip",
+      "http_status": 206,
+      "bytes": 58182127,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_02_Carved_Cabinet.zip"
+    },
+    {
+      "file": "PBR_03_Three_Fold_Screen.zip",
+      "http_status": 206,
+      "bytes": 55160070,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_03_Three_Fold_Screen.zip"
+    },
+    {
+      "file": "PBR_04_Rug_And_Pouf.zip",
+      "http_status": 206,
+      "bytes": 33183968,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_04_Rug_And_Pouf.zip"
+    },
+    {
+      "file": "PBR_05_Dragon_Pedestal.zip",
+      "http_status": 206,
+      "bytes": 62604766,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_05_Dragon_Pedestal.zip"
+    },
+    {
+      "file": "PBR_06_Vanity_Cosmetics.zip",
+      "http_status": 206,
+      "bytes": 40402096,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_06_Vanity_Cosmetics.zip"
+    },
+    {
+      "file": "PBR_07_Porcelain_And_Blossoms.zip",
+      "http_status": 206,
+      "bytes": 30522755,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_07_Porcelain_And_Blossoms.zip"
+    },
+    {
+      "file": "PBR_08_Jewellery_Casket_And_Fan.zip",
+      "http_status": 206,
+      "bytes": 86236347,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_08_Jewellery_Casket_And_Fan.zip"
+    },
+    {
+      "file": "PBR_09_Personal_Boxes_And_Jade.zip",
+      "http_status": 206,
+      "bytes": 27152298,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_09_Personal_Boxes_And_Jade.zip"
+    },
+    {
+      "file": "PBR_10_Lotus_Wall_Scroll.zip",
+      "http_status": 206,
+      "bytes": 12096832,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_10_Lotus_Wall_Scroll.zip"
+    },
+    {
+      "file": "PBR_11_Chinese_Lanterns.zip",
+      "http_status": 206,
+      "bytes": 51610679,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_11_Chinese_Lanterns.zip"
+    },
+    {
+      "file": "PBR_A_Vanity_Rebuilt.zip",
+      "http_status": 206,
+      "bytes": 74005331,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_A_Vanity_Rebuilt.zip"
+    },
+    {
+      "file": "PBR_B_Mirror_Rebuilt.zip",
+      "http_status": 206,
+      "bytes": 100533173,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_B_Mirror_Rebuilt.zip"
+    },
+    {
+      "file": "PBR_C_Curtains_Rebuilt.zip",
+      "http_status": 206,
+      "bytes": 48093280,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_C_Curtains_Rebuilt.zip"
+    },
+    {
+      "file": "PBR_D_Gown_Rebuilt.zip",
+      "http_status": 206,
+      "bytes": 168333306,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_D_Gown_Rebuilt.zip"
+    },
+    {
+      "file": "PBR_E_Dragon_Replacement.zip",
+      "http_status": 206,
+      "bytes": 36578196,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/PBR_Packages/PBR_E_Dragon_Replacement.zip"
+    },
+    {
+      "file": "Scarlet_Lotus_Final.blend",
+      "http_status": 206,
+      "bytes": 608323477,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Final.blend"
+    },
+    {
+      "file": "Scarlet_Lotus_Final.fbx",
+      "http_status": 206,
+      "bytes": 158532540,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Scarlet_Lotus_Final.fbx"
+    },
+    {
+      "file": "Substance_Painter_Ready.zip",
+      "http_status": 206,
+      "bytes": 270006401,
+      "first_64_bytes_match_local": true,
+      "url": "https://media.githubusercontent.com/media/lisovaarzu/blender-practice-2-1/scarlet-lotus-final/Scarlet_Lotus/Substance_Painter_Ready.zip"
+    }
+  ],
+  "text_files_fetched_and_sha256_matched": [
+    "Material_Application_RU.txt",
+    "Technical_Check.txt",
+    "Cameras_And_Lighting_RU.txt",
+    "README.md"
+  ],
+  "source_photos": 8,
+  "layered_psd": 8,
+  "final_docx_created": false,
+  "new_report_renders_created": false,
+  "note": "This verifies actual media.githubusercontent.com contents, not only Git LFS pointer text."
+}
